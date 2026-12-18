@@ -1,0 +1,61 @@
+name: "🐞 [QA] Report de Bug"
+description: "Registra uma falha reproduzível encontrada durante a validação de uma PR ou Issue Pai."
+title: "[BUG] "
+labels: ["status:changes-requested"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Instruções para o QA (`role:qa`)
+        - Aplique a label do retry atual (`qa-retry:1` ou `qa-retry:2`) e o papel do Dev responsável (`role:backend` ou `role:frontend`).
+        - Se esta for a **3ª falha consecutiva**, NÃO devolva para o Dev: remova `status:changes-requested`/`qa-retry:2` e aplique `escalate:tech-lead` + `blocked`.
+
+  - type: input
+    id: related_refs
+    attributes:
+      label: "1. Referências (PR / Sub-issue / Issue Pai)"
+      placeholder: "PR #24 | Sub-issue #18 | Issue Pai #12"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: retry_count
+    attributes:
+      label: "2. Tentativa de Correção (Anti-Loop)"
+      options:
+        - "qa-retry:1 (1ª reprovação — devolver ao Dev)"
+        - "qa-retry:2 (2ª reprovação — devolver ao Dev)"
+        - "escalate:tech-lead (3ª reprovação — STOP e escalar)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: "3. Passos para Reproduzir"
+      description: "Sequência exata para o Dev reproduzir o erro."
+      placeholder: |
+        1. Enviar `POST /orders` com `qty: 0`
+        2. Observar resposta da API
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: "4. Resultado Esperado vs. Resultado Obtido"
+      description: "Inclua a comparação com o Penpot quando o bug for visual."
+      placeholder: |
+        - **Esperado:** Retornar `400 Bad Request` com mensagem de validação.
+        - **Obtido:** Retornou `500 Internal Server Error`.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "5. Logs / Evidências"
+      description: "Trecho de log, erro do terminal, output do Playwright, prints ou link do Penpot."
+      render: text
+    validations:
+      required: false

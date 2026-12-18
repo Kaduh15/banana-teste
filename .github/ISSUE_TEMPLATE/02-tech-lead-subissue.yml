@@ -1,0 +1,77 @@
+name: "⚙️ [Tech Lead] Sub-issue Técnica"
+description: "Tarefa técnica atômica criada pelo Tech Lead e vinculada a uma Issue Pai."
+title: "[TECH] "
+labels: ["status:ready"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Instruções para o Tech Lead (`role:tech-lead`)
+        - Vincule esta Sub-issue à **Issue Pai** correspondente (sub-issue nativa) e adicione `role:backend` ou `role:frontend`.
+        - Não deixe decisões de contrato ou schema abertas para o Dev.
+        - A branch de trabalho sai de `dev` e o PR tem base em `dev` com `Closes #<número-desta-sub-issue>`.
+
+  - type: input
+    id: parent_issue
+    attributes:
+      label: "1. Issue Pai Relacionada"
+      description: "Informe o número da Issue Pai (ex.: #12)."
+      placeholder: "#12"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target_role
+    attributes:
+      label: "2. Papel Responsável"
+      options:
+        - "role:backend"
+        - "role:frontend"
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: "3. Objetivo Técnico"
+      description: "O que deve ser implementado nesta fatia atômica."
+      placeholder: "Ex.: Implementar endpoint POST /orders validando payload e persistindo no banco."
+    validations:
+      required: true
+
+  - type: textarea
+    id: contract
+    attributes:
+      label: "4. Contrato / Schema / Referência de UI"
+      description: "Cole o contrato exato (request/response/erros), tabela afetada ou link para docs/ e Penpot."
+      placeholder: |
+        Endpoint: `POST /orders`
+        Request: `{ "items": [{ "productId": "uuid", "qty": 1 }] }`
+        Response 201: `{ "id": "uuid", "status": "PENDING" }`
+        Erros: `400 VALIDATION_ERROR`, `401 UNAUTHORIZED`
+        Penpot: `https://...`
+    validations:
+      required: true
+
+  - type: textarea
+    id: target_files
+    attributes:
+      label: "5. Módulos / Arquivos Alvo"
+      description: "Onde a alteração deve acontecer (arquitetura feature-based)."
+      placeholder: |
+        - `src/features/orders/orders.controller.ts`
+        - `src/features/orders/orders.service.ts`
+        - `src/features/orders/orders.spec.ts`
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: dev_checklist
+    attributes:
+      label: "6. Definition of Done (DoD) para o Dev"
+      options:
+        - label: "Branch criada a partir de `dev` (`feature/issue-<ID>-<slug>` ou `fix/issue-<ID>-<slug>`)"
+        - label: "Commits seguindo Conventional Commits"
+        - label: "PR aberta com base em `dev` e vinculada com `Closes #<ID-desta-sub-issue>`"
+        - label: "Lint, typecheck, testes e build passando sem erros"
+        - label: "Sem código morto, logs temporários ou dependências não solicitadas"

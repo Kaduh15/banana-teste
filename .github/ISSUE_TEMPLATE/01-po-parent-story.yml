@@ -1,0 +1,88 @@
+name: "📋 [PO] Issue Pai — História de Produto"
+description: "Cria uma história de negócio no Backlog com escopo e critérios de aceite para Design, Tech Lead e Devs."
+title: "[FEAT] "
+labels: ["status:backlog", "role:po"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Instruções para o PO (`role:po`)
+        - Descreva **o problema e o comportamento esperado**, sem definir stack, banco de dados ou arquitetura.
+        - Faça perguntas ao usuário com `ask_user`, **uma por vez**.
+        - Ao finalizar o refinamento, troque as labels para `status:design` e `role:designer`.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "1. Problema / Contexto"
+      description: "Qual dor do usuário ou necessidade de negócio esta entrega resolve?"
+      placeholder: "Ex.: Usuários precisam acompanhar o status do pedido sem precisar entrar em contato com o suporte."
+    validations:
+      required: true
+
+  - type: textarea
+    id: target_user
+    attributes:
+      label: "2. Público-alvo"
+      description: "Quem é o usuário principal desta versão?"
+      placeholder: "Ex.: Clientes autenticados que fizeram um pedido nos últimos 30 dias."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope_in
+    attributes:
+      label: "3. Escopo do MVP (O que ENTRA)"
+      description: "Liste de forma objetiva tudo o que faz parte desta entrega."
+      placeholder: |
+        - Permitir criação de pedido com itens básicos
+        - Exibir lista de pedidos com status atual
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope_out
+    attributes:
+      label: "4. Fora de Escopo (O que NÃO entra)"
+      description: "Ajuda a evitar scope creep pelos agentes de Design, Tech Lead e Dev."
+      placeholder: |
+        - Cancelamento automático
+        - Notificação via WhatsApp
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "5. Critérios de Aceite (Given / When / Then)"
+      description: "Critérios testáveis que o QA usará para aprovar ou reprovar a entrega."
+      placeholder: |
+        - **Dado** que o usuário está autenticado
+        - **Quando** submeter o formulário com campos válidos
+        - **Então** o pedido deve ser salvo com status `PENDING` e exibido na listagem
+    validations:
+      required: true
+
+  - type: textarea
+    id: design_notes
+    attributes:
+      label: "6. Penpot / Design System (preenchido pelo Designer)"
+      description: "O agente `role:designer` deve anexar links do Penpot, telas, estados e tokens aqui e em `docs/02-ui-flows.md` antes de devolver ao PO."
+      placeholder: |
+        - Arquivo Penpot:
+        - Página de Design System/Tokens:
+        - Telas e estados:
+    validations:
+      required: false
+
+  - type: textarea
+    id: approvals
+    attributes:
+      label: "7. Validação de Escopo e Visual (PO + Usuário)"
+      description: "Registre o OK final do usuário antes de mover para `status:architecture`."
+      placeholder: |
+        - Escopo aprovado em:
+        - Visual aprovado em:
+        - Observações:
+    validations:
+      required: false
