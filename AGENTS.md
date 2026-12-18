@@ -72,14 +72,30 @@ Cada Issue/Sub-issue deve ter **apenas UMA label `status:*` ativa por vez** e, q
 
 - **Branches:**
   - `main`: código estável de produção.
-  - `dev`: integração contínua das entregas validadas.
+  - `dev`: integração contínua das entregas validadas. Deve ser criada a partir de `main` (nunca como branch órfã).
   - `feature/issue-<ID>-<slug>`: novas funcionalidades, criadas a partir de `dev`.
   - `fix/issue-<ID>-<slug>`: correções de bugs, criadas a partir de `dev`.
-- **PRs:** sempre com base em `dev`, vinculados à Sub-issue com `Closes #<ID-da-sub-issue>`.
-- **Commits (Conventional Commits):** pequenos e atômicos.
-  - Ex.: `feat(orders): add POST /orders endpoint`, `fix(ui): handle empty cart state`
+- **PRs:** sempre com base em `dev`, vinculados à Sub-issue com `Closes #<ID-da-sub-issue>`. O `project-sync` processa apenas PRs com base em `dev`; PRs de release `dev → main` são ignorados pelo sync.
+- **Commits (Conventional Commits com título + corpo descritivo):** pequenos e atômicos.
+  - **Título:** `<tipo>(<escopo>): <título curto>` no imperativo, até ~72 caracteres, sem ponto final. Tipos: `feat`, `fix`, `chore`, `refactor`, `test`, `docs`, `style`, `perf`, `build`, `ci`.
+  - **Corpo obrigatório:** separado do título por uma linha em branco, explicando o que foi alterado, o motivo, o impacto e decisões relevantes. Pode usar bullets.
+  - **Rodapé opcional:** `Refs #<ID>` para referenciar a Sub-issue. O fechamento continua sendo pela PR com `Closes #<sub-issue>`, não no commit.
+  - Exemplo:
+    ```text
+    feat(orders): add POST /orders endpoint
+
+    Implementa a criação de pedidos com validação de itens e persistência
+    no banco, seguindo o contrato de docs/03-architecture.md.
+
+    - Valida payload e retorna 400 VALIDATION_ERROR
+    - Persiste o pedido com status PENDING
+    - Adiciona testes de integração para sucesso, 400 e 401
+
+    Refs #18
+    ```
 - **Checklist obrigatório antes de abrir ou atualizar PR (Devs):**
   - [ ] PR vinculada com `Closes #<ID-da-sub-issue>` e base `dev`.
+  - [ ] Commits seguem Conventional Commits com título e corpo descritivo.
   - [ ] Lint, formatação, checagem de tipos e testes sem erros.
   - [ ] Build executando limpo.
   - [ ] Sem código morto, logs temporários (`console.log`) ou dependências não solicitadas.

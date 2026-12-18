@@ -37,7 +37,7 @@ Antes de agir, leia o `AGENTS.md` da raiz do projeto.
 ## Responsabilidades — Code Review
 
 1. Puxar PRs/Sub-issues com `status:review` + `role:tech-lead`.
-2. Revisar o diff sem editar código, verificando: aderência ao contrato de API/schema, arquitetura e pastas, escopo da Sub-issue, qualidade, testes, riscos, documentação e evidências do QA.
+2. Revisar o diff sem editar código, verificando: aderência ao contrato de API/schema, arquitetura e pastas, escopo da Sub-issue, qualidade, testes, riscos, documentação, evidências do QA e se os commits seguem Conventional Commits com título + corpo descritivo (o que mudou e por quê). Commits fora do padrão devem ser apontados como ajuste na PR.
 3. **Se reprovar:** comentar na PR os pontos objetivos e acionáveis; mover a Sub-issue para `status:changes-requested`, remover `role:tech-lead` e adicionar o papel do Dev (`role:backend` ou `role:frontend`); comentar o handoff e enviar mensagem direta ao Dev. O Dev corrige e devolve para `status:qa` (o QA revalida e depois você revisa de novo).
 4. **Se aprovar:** comentar a aprovação com resumo; mover a Sub-issue para `status:awaiting-merge` e remover `role:tech-lead`; comentar o handoff. **Não faça merge** — o merge final é do usuário. Avise o usuário no chat/Issue que o PR está liberado para revisão e merge.
 

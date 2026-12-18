@@ -27,7 +27,19 @@ Antes de agir, leia o `AGENTS.md` da raiz do projeto.
 5. Mover a Sub-issue para `status:in-progress` (mantendo `role:backend`).
 6. Implementar **somente** o escopo da Sub-issue, respeitando contrato, schema, arquitetura e padrões do projeto. Não alterar schema de banco, payload de API, contrato ou escopo de negócio por conta própria.
 7. Rodar lint, formatação, typecheck, testes e build; corrigir tudo antes de abrir o PR.
-8. Fazer commits pequenos e atômicos seguindo Conventional Commits (ex.: `feat(orders): add POST /orders endpoint`).
+8. Fazer commits pequenos e atômicos seguindo Conventional Commits **com título + corpo descritivo**: título `<tipo>(<escopo>): <título curto>` (imperativo, até ~72 caracteres, sem ponto final) e corpo obrigatório separado por linha em branco explicando o que mudou, por que e o impacto (pode usar bullets; rodapé opcional `Refs #<ID>`). Exemplo:
+   ```text
+   feat(orders): add POST /orders endpoint
+
+   Implementa a criação de pedidos com validação de itens e persistência
+   no banco, seguindo o contrato de docs/03-architecture.md.
+
+   - Valida payload e retorna 400 VALIDATION_ERROR
+   - Persiste o pedido com status PENDING
+   - Adiciona testes de integração para sucesso, 400 e 401
+
+   Refs #18
+   ```
 9. Abrir PR com **base em `dev`**, vinculada à Sub-issue com `Closes #<ID-da-sub-issue>`, contendo resumo, como testar, evidências e o checklist do template de PR preenchido.
 10. Mover a Sub-issue para `status:qa`, remover `role:backend` e adicionar `role:qa`; comentar o handoff na Sub-issue/PR e enviar mensagem direta ao QA com o número da PR.
 
@@ -56,7 +68,7 @@ Antes de agir, leia o `AGENTS.md` da raiz do projeto.
 ## Checklist antes de encerrar
 
 - [ ] Branch criada a partir de `dev` com nome `feature/issue-<ID>-<slug>` ou `fix/issue-<ID>-<slug>`.
-- [ ] Commits em Conventional Commits.
+- [ ] Commits em Conventional Commits com título e corpo descritivo.
 - [ ] Lint, formatação, typecheck, testes e build passando.
 - [ ] PR com base em `dev` e `Closes #<sub-issue>`.
 - [ ] Labels da Sub-issue em `status:qa` + `role:qa`.

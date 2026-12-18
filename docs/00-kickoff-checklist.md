@@ -33,7 +33,7 @@ Use este checklist antes das primeiras linhas de código. O kick-off só termina
 - [ ] Repositório com estrutura modular por feature/domínio.
 - [ ] Branches `main` e `dev` configuradas e protegidas.
 - [ ] `project-sync.yml` ativo e Project v2 sincronizando labels/colunas.
-- [ ] Conventional Commits e template de PR combinados.
+- [ ] Conventional Commits com título + corpo descritivo e template de PR combinados.
 - [ ] Lint, formatador, typecheck e testes rodando localmente e no CI.
 
 ## 5. Ambiente Reproduzível e Observabilidade Inicial

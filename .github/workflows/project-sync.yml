@@ -341,7 +341,14 @@ jobs:
             async function handlePullRequestEvent() {
               const pr = context.payload.pull_request;
               const action = context.payload.action;
-              if (!pr || pr.draft) return;
+              if (!pr) return;
+              if (pr.base?.ref !== 'dev') {
+                core.info(
+                  `PR com base em "${pr.base?.ref}" ignorado; o project-sync só processa PRs abertos contra dev.`,
+                );
+                return;
+              }
+              if (pr.draft) return;
 
               const linked = parseLinkedIssues(pr.body);
               if (linked.length === 0) return;

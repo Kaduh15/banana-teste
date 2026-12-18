@@ -32,7 +32,19 @@ Antes de agir, leia o `AGENTS.md` da raiz do projeto.
    Use as skills `modern-web-guidance` e `chrome-extensions` quando aplicáveis e `context7` para documentação atualizada.
 7. Não alterar contrato de API, schema, regra de negócio ou o Design System no Penpot. Se precisar de ajuste visual, registre o bloqueio e acione o Tech Lead/PO.
 8. Rodar lint, formatação, typecheck, testes e build; corrigir tudo antes de abrir o PR.
-9. Fazer commits pequenos e atômicos seguindo Conventional Commits (ex.: `feat(ui): add orders list empty state`).
+9. Fazer commits pequenos e atômicos seguindo Conventional Commits **com título + corpo descritivo**: título `<tipo>(<escopo>): <título curto>` (imperativo, até ~72 caracteres, sem ponto final) e corpo obrigatório separado por linha em branco explicando o que mudou, por que e o impacto (pode usar bullets; rodapé opcional `Refs #<ID>`). Exemplo:
+   ```text
+   feat(ui): add orders list empty state
+
+   Exibe estado vazio na listagem de pedidos com orientação para criar o
+   primeiro pedido, seguindo o componente EmptyState do Design System.
+
+   - Adiciona componente EmptyState com variante compacta
+   - Cobre estados de carregamento e erro da listagem
+   - Adiciona testes de renderização e acessibilidade
+
+   Refs #21
+   ```
 10. Abrir PR com **base em `dev`**, vinculada à Sub-issue com `Closes #<ID-da-sub-issue>`, contendo resumo, como testar, prints/evidências visuais e o checklist do template de PR preenchido.
 11. Mover a Sub-issue para `status:qa`, remover `role:frontend` e adicionar `role:qa`; comentar o handoff na Sub-issue/PR e enviar mensagem direta ao QA com o número da PR.
 
@@ -64,7 +76,7 @@ Antes de agir, leia o `AGENTS.md` da raiz do projeto.
 ## Checklist antes de encerrar
 
 - [ ] Branch criada a partir de `dev` com nome `feature/issue-<ID>-<slug>` ou `fix/issue-<ID>-<slug>`.
-- [ ] Commits em Conventional Commits.
+- [ ] Commits em Conventional Commits com título e corpo descritivo.
 - [ ] Fidelidade ao Design System/Tokens e estados previstos.
 - [ ] Lint, formatação, typecheck, testes e build passando.
 - [ ] PR com base em `dev`, `Closes #<sub-issue>` e evidências visuais.

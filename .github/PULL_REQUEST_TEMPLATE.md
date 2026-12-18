@@ -18,7 +18,7 @@ Closes #
 ## Checklist (Dev)
 
 - [ ] Branch criada a partir de `dev` (`feature/issue-<ID>-<slug>` ou `fix/issue-<ID>-<slug>`)
-- [ ] Commits seguindo Conventional Commits
+- [ ] Commits seguem Conventional Commits com título e corpo descritivo (o que mudou e por quê)
 - [ ] PR com base em `dev` e vinculada com `Closes #<sub-issue>`
 - [ ] Lint, formatação, typecheck, testes e build passando
 - [ ] Sem código morto, `console.log` temporário ou dependências não solicitadas

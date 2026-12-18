@@ -74,6 +74,9 @@ Labels auxiliares: `role:po`, `role:designer`, `role:tech-lead`, `role:backend`,
 ## Como aplicar em um projeto novo
 
 1. Crie o repositório a partir deste template (ou copie os arquivos) e clone localmente.
+
+   > **Atenção:** o GitHub copia apenas a branch padrão (`main`); a branch `dev` não vem junto. **Não crie a `dev` pelo botão “Initialize branch” do GitHub UI** — isso cria uma branch órfã, sem histórico compartilhado com `main`, e gera erro de *unrelated histories* em merges/PRs. Deixe o `bootstrap-github.sh` criar a `dev` a partir da `main` (passo 3) ou crie manualmente a partir da `main`.
+
 2. Autentique o GitHub CLI com os escopos necessários:
 
    ```bash
@@ -98,6 +101,38 @@ Labels auxiliares: `role:po`, `role:designer`, `role:tech-lead`, `role:backend`,
 
 4. Crie (ou ajuste) os 6 agentes no OpenBot com os prompts e metadados de `openbot/agents/`. Veja `openbot/README.md`.
 5. Envie a ideia inicial ao PO e acompanhe o fluxo pelas Issues e pelo Project.
+
+## Padrão de commits
+
+Todo commit deve ter **título + corpo descritivo**:
+
+```text
+<tipo>(<escopo>): <título curto>
+
+<descrição detalhada: o que mudou e por quê>
+
+- <detalhes relevantes>
+- <impacto, decisões ou observações>
+```
+
+- **Título:** Conventional Commits (`feat`, `fix`, `chore`, `refactor`, `test`, `docs`, `style`, `perf`, `build`, `ci`), no imperativo, curto (até ~72 caracteres), sem ponto final.
+- **Corpo obrigatório:** separado do título por uma linha em branco, explicando o que foi alterado, o motivo, o impacto e decisões relevantes. Pode usar bullets.
+- **Rodapé opcional:** `Refs #<ID>` para referenciar a Sub-issue. O fechamento continua sendo pela PR com `Closes #<sub-issue>`, não no commit.
+
+Exemplo:
+
+```text
+feat(orders): add POST /orders endpoint
+
+Implementa a criação de pedidos com validação de itens e persistência
+no banco, seguindo o contrato de docs/03-architecture.md.
+
+- Valida payload e retorna 400 VALIDATION_ERROR
+- Persiste o pedido com status PENDING
+- Adiciona testes de integração para sucesso, 400 e 401
+
+Refs #18
+```
 
 ## Validação local
 
@@ -126,6 +161,30 @@ O script valida o token (acesso ao repositório e leitura do Project) antes de g
 ## Observações
 
 - **Project e template:** o GitHub não copia um Project v2 ao criar um repositório a partir do template. Rode o `bootstrap-github.sh` em cada projeto novo para criar labels, Project, view Kanban, variável/secret e branch `dev`.
-- **PRs vão para `dev`:** como o GitHub só fecha issues automaticamente em merges para a branch padrão, o `project-sync.yml` fecha as issues vinculadas via `Closes #N` quando o PR é mergeado em `dev`.
+- **Branch `dev`:** deve ser criada a partir de `main` (o bootstrap faz isso). Nunca use “Initialize branch” no GitHub UI para criar `dev`, pois gera histórico desconectado.
+- **PRs vão para `dev`:** o `project-sync.yml` processa apenas PRs com base em `dev`. PRs de release `dev → main` são ignorados pelo sync. Como o GitHub só fecha issues automaticamente em merges para a branch padrão, o workflow fecha as issues vinculadas via `Closes #N` quando o PR é mergeado em `dev`.
 - **Merge final é seu:** nenhum agente faz merge. O Tech Lead aprova o Code Review e move para `status:awaiting-merge`.
 - **Modelo gratuito:** se qualquer agente cair no fallback `opencode/deepseek-v4.1-flash-free`, ele deve parar e avisar, sem editar código, Penpot ou Issues.
+
+## Troubleshooting — históricos desconectados entre `main` e `dev`
+
+Sintoma: `git merge`/PR acusa *unrelated histories* ou `gh api repos/<owner>/<repo>/compare/main...dev` retorna “No common ancestor”.
+
+1. Confira se as árvores são idênticas:
+   ```bash
+   git fetch origin
+   git diff --stat origin/main origin/dev
+   ```
+2. Se o diff estiver vazio (nenhum conteúdo exclusivo em `dev`), aponte `dev` para `main`:
+   ```bash
+   git push --force-with-lease origin main:dev
+   git fetch origin
+   git branch -f dev origin/dev 2>/dev/null || git branch dev --track origin/dev
+   ```
+3. Se `dev` tiver commits exclusivos, faça merge manual preservando o histórico:
+   ```bash
+   git checkout dev
+   git merge main --allow-unrelated-histories
+   git push origin dev
+   ```
+   (ou cherry-pick dos commits necessários para uma branch criada a partir de `main`).
