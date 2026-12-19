@@ -126,6 +126,106 @@ O estilo aprovado para a Landing Page é o **Editorial Agro com linhas finas**: 
   - `empty`: garantia de catálogo estático sempre preenchido com as 5 variedades + padrão visual de consulta direta de lote específico via WhatsApp. O cartão interno do bloco `Empty` foi reposicionado `15px` abaixo da última linha do texto introdutório, eliminando a sobreposição, e a coluna mantém respiro inferior de `46px` até a borda da prancha.
 - **Validação visual:** A prancha 05 foi ajustada no Lote 2 e exportada com 1280×1140; a conferência de recorte confirmou o texto introdutório completo (`"...exibimos o cartão de consulta direta:"`) visível acima do cartão interno e sem cortes no rodapé.
 
+## Tema Escuro — Verde-floresta noturno (Issue #14)
+
+> Entrega do Designer (`status:design` + `role:designer`). A direção visual foi aprovada pelo usuário na **Rodada 1** (pranchas `06` e `06b`) e replicada para as demais telas, estados, tokens e Design System na **Rodada 2**. O tema claro (`00` a `05`) e os seus 65 tokens permanecem intactos.
+
+### Links no Penpot (arquivo `Casa da Banana Dourada`)
+
+- **Arquivo:** [Casa da Banana Dourada](https://penpot-penpot-ea77c5-132-226-157-144.sslip.io/#/workspace?team-id=849747d9-4a1d-80ab-8009-1718ef472f56&project-id=849747d9-4a1d-80ab-8009-1718ef47598c&file-id=849747d9-4a1d-80ab-8009-1e12caa2af7f&page-id=2ec76db9-f059-809c-8009-1e13757116b3)
+- **Página Telas e Fluxos (pranchas `06` a `10`):** [Telas e Fluxos](https://penpot-penpot-ea77c5-132-226-157-144.sslip.io/#/workspace?team-id=849747d9-4a1d-80ab-8009-1718ef472f56&project-id=849747d9-4a1d-80ab-8009-1718ef47598c&file-id=849747d9-4a1d-80ab-8009-1e12caa2af7f&page-id=2ec76db9-f059-809c-8009-1e13757116b3) — pranchas do tema escuro: `06`, `06b`, `07`, `08`, `09`, `10`.
+- **Página Tokens (prancha `11` + conjunto escuro):** [Tokens](https://penpot-penpot-ea77c5-132-226-157-144.sslip.io/#/workspace?team-id=849747d9-4a1d-80ab-8009-1718ef472f56&project-id=849747d9-4a1d-80ab-8009-1718ef47598c&file-id=849747d9-4a1d-80ab-8009-1e12caa2af7f&page-id=849747d9-4a1d-80ab-8009-1e12caa2af80)
+- **Página Design System (prancha `12`):** [Design System](https://penpot-penpot-ea77c5-132-226-157-144.sslip.io/#/workspace?team-id=849747d9-4a1d-80ab-8009-1718ef472f56&project-id=849747d9-4a1d-80ab-8009-1718ef47598c&file-id=849747d9-4a1d-80ab-8009-1e12caa2af7f&page-id=2ec76db9-f059-809c-8009-1e13756f1ddb)
+- **Issue Pai:** #14 — `[FEAT] Tema escuro (Verde-floresta noturno) — Casa da Banana Dourada`
+
+### Direção visual — Verde-floresta noturno
+
+Mantém o **Editorial Agro com linhas finas** do tema claro, trocando o papel creme por tons profundos de verde-floresta e usando o dourado e o verde-folha como acentos:
+
+- **Base e superfícies:** canvas `#0B1F17`, superfícies elevadas `#0E281D`, superfícies de apoio `#102A20`, faixa de passos `#123527` e rodapé `#07160F`.
+- **Linhas divisórias de `1px`:** fortes `#2E5441`, suaves `#244434`, molduras de foto `#335846`; faixas ativas com tinta quente (`#2C2616` / `#2C2A16`) ou verde (`#123024` / `#0F2A21`).
+- **Texto:** principal `#F2ECDC` (14,6:1 sobre o canvas), corpo `#EDE7D6`, apoio `#B9C9BC` (9,9:1) e metadados `#8FA899` (6,7:1).
+- **Acentos:** dourado `#F2C14E` (10,2:1 sobre o canvas) e rótulo dourado `#E8B23A`; verde-folha `#7FD49A` para rótulos e links de apoio.
+- **Sem sombras e com quinas retas:** raio `2px` em botões/superfícies e `4px` no anel de foco; ornamentos botânicos e pontilhados suavizados (`#3F7A5F` / `#3D6B54`).
+- **Fotografia real preservada:** as 7 fotos aprovadas (colheita, produtor e cinco variedades) seguem iguais; molduras e cantoneiras passam a usar linha clara e ouro.
+
+### Pranchas do tema escuro e arquivos exportados
+
+Arquivos exportados em `../../exports/` (pasta `exports/` na raiz do projeto; o tema claro `00`–`05` não foi sobrescrito):
+
+| Prancha no Penpot (página) | Dimensões | PNG exportado | Conteúdo |
+| :--- | :--- | :--- | :--- |
+| `06 - Desktop (1280px) — Atacado — Tema Escuro (Verde-floresta noturno)` (Telas e Fluxos) | `1280 × 3280` | `06-dark-desktop-atacado.png` | Hero, alternador, catálogo com cotação do dia, carga mista, diferenciais, passos, logística, depoimentos, FAQ e rodapé; botão Sol/Lua `48×48` e CTA `236×48` no cabeçalho |
+| `06b - Mobile (375px) — Detalhe do Cabeçalho Tema Escuro` (Telas e Fluxos) | `860 × 620` | `06b-dark-header-mobile-detail.png` | Recorte do topo da home em `375px` + especificações de marca, botão Sol/Lua e CTA WhatsApp no mobile |
+| `07 - Desktop (1280px) — Varejo — Tema Escuro (Verde-floresta noturno)` (Telas e Fluxos) | `1280 × 3280` | `07-dark-desktop-varejo.png` | Varejo ativo em dourado `#F2C14E`, preços de referência por kg/penca, sacola mista, logística de retirada/delivery local |
+| `08 - Mobile (375px) — Varejo — Tema Escuro (Verde-floresta noturno)` (Telas e Fluxos) | `375 × 5801` | `08-dark-mobile-varejo.png` | Mobile Varejo completo, cabeçalho com Sol/Lua `48×48` e CTA `139×48`, 5 variedades com preços de referência |
+| `09 - Mobile (375px) — Atacado — Tema Escuro (Verde-floresta noturno)` (Telas e Fluxos) | `375 × 5801` | `09-dark-mobile-atacado.png` | Mobile Atacado completo, cabeçalho com Sol/Lua `48×48` e CTA `139×48`, cotação do dia por caixa |
+| `10 - Tema Escuro — Estados de UI, Sol/Lua, WhatsApp & Fallbacks` (Telas e Fluxos) | `1280 × 1730` | `10-dark-estados.png` | Estados do botão Sol/Lua (claro/escuro, hover, pressionado/ativo, foco), CTAs WhatsApp, cópia de telefone, erro/fallback, loading e empty |
+| `11 - Tokens do Tema Escuro (Verde-floresta noturno)` (Tokens) | `1360 × 1640` | `11-dark-tokens.png` | Paleta completa, dimensões, foco, raios e contraste verificado |
+| `12 - Design System — Tema Escuro (Verde-floresta noturno)` (Design System) | `1360 × 1850` | `12-dark-design-system.png` | Botão Sol/Lua, CTAs, abas de perfil, selos, listas editoriais, tipografia, ficha de variedade e ticket |
+
+### Tokens do tema escuro — 56 tokens em conjunto separado
+
+O Penpot mantém o conjunto ativo **`Casa da Banana Dourada`** com os **65 tokens do tema claro** sem alteração e recebe o conjunto **`Casa da Banana Dourada — Tema Escuro`** (ativo, prefixo `dark.`) com **56 tokens**: 47 cores, 5 dimensões, 2 espessuras de borda e 2 raios. Nomes de token não colidem entre si, então os dois conjuntos podem permanecer ativos.
+
+**Cores (47 `dark.color.*`):**
+
+| Grupo | Tokens e valores |
+| :--- | :--- |
+| Superfícies | `bg.canvas #0B1F17`, `bg.surface #0E281D`, `bg.surfaceRaised #102A20`, `bg.raisedStrong #143326`, `bg.band #123527`, `bg.footer #07160F`, `bg.footerBox #102C21`, `bg.activeWarm #2C2616`, `bg.activeGoldBand #2C2A16`, `bg.activeGreenBand #123024`, `bg.activeGreenPanel #0F2A21`, `bg.ticket #123024` |
+| Linhas e ornamentos | `line.strong #2E5441`, `line.soft #244434`, `line.accent #335846`, `line.warm #5A4A22`, `line.green #2E5B48`, `line.footer #24503E`, `decor.botanical #3F7A5F`, `decor.dots #3D6B54`, `decor.grid #1E3D2F` |
+| Texto | `text.primary #F2ECDC`, `text.body #EDE7D6`, `text.secondary #B9C9BC`, `text.muted #8FA899`, `text.onGold #0B1F17`, `text.onGoldMuted #3B2F0E` |
+| Acentos e ações | `accent.gold #F2C14E`, `accent.goldLabel #E8B23A`, `accent.leaf #7FD49A`, `accent.leafStrong #4FB77C`, `accent.leafCta #8AE0A6`, `action.whatsapp #15803D`, `action.whatsappText #FFFFFF`, `action.surfaceGreen #1B4A33` |
+| Selos de maturação | `badge.verdeBg #173F2B`, `badge.verdeText #A7E8BC`, `badge.verdeDot #3FBF6F`; `badge.devezBg #3D3115`, `badge.devezText #F5D27A`, `badge.devezDot #E0A82E`; `badge.maduraBg #432416`, `badge.maduraText #FFB48A`, `badge.maduraDot #E8783C` |
+| Botão de tema e foco | `toggle.bg #102A20`, `toggle.border #3A5F4B`, `focus.ring #F2C14E` |
+
+**Dimensões, bordas e raios:**
+
+- `dark.dimension.touchTarget = 48`, `dark.dimension.toggleDesktop = 48`, `dark.dimension.toggleMobile = 48`, `dark.dimension.ctaHeightHeader = 48`, `dark.dimension.ctaHeightCard = 46`.
+- `dark.borderWidth.hairline = 1`, `dark.borderWidth.focus = 2`.
+- `dark.borderRadius.surface = 2`, `dark.borderRadius.focus = 4`.
+
+**Contraste verificado (WCAG 2.1):** texto principal `#F2ECDC` em `#0B1F17` = **14,6:1**; apoio `#B9C9BC` em `#0B1F17` = **9,9:1**; metadados `#8FA899` em `#0B1F17` = **6,7:1**; dourado `#F2C14E` em `#0B1F17` = **10,2:1**; `#0B1F17` sobre dourado `#F2C14E` = **10,2:1**; branco `#FFFFFF` no CTA `#15803D` = **5,0:1** (hover mantém `#15803D` com borda/seta douradas; pressionado `#0E6A32` = **6,7:1**); selo Verde `#A7E8BC` em `#173F2B` = **8,4:1**; selo De vez `#F5D27A` em `#3D3115` = **8,7:1**; selo Madura `#FFB48A` em `#432416` = **8,1:1**.
+
+### Comportamento: automático, manual e memória
+
+1. **Automático na primeira visita:** sem escolha manual salva, o tema segue a preferência do aparelho (`prefers-color-scheme`): aparelhos configurados para modo escuro abrem diretamente no **Verde-floresta noturno**; os demais permanecem no tema claro aprovado.
+2. **Alternância manual:** o botão **Sol/Lua** no cabeçalho principal alterna imediatamente entre claro e escuro, sem perder a posição de leitura nem o perfil selecionado (`Atacado` / `Varejo`). O ícone indica a **ação**: **Lua** no tema claro (ir para o escuro) e **Sol** no tema escuro (voltar ao claro).
+3. **Memória da escolha:** a escolha manual é salva no navegador (por exemplo, `localStorage`, sem dados pessoais) e passa a ter prioridade sobre a preferência do sistema nas próximas visitas; o usuário pode alternar novamente a qualquer momento.
+4. **Sem JavaScript:** a página mantém o tema claro como padrão legível e todo o conteúdo e telefone de fallback continuam acessíveis.
+5. **Acessibilidade do controle:** usar um `<button>` real com rótulo que descreve a ação (ex.: `aria-label="Alternar para o tema escuro"` / `"Alternar para o tema claro"`), estado `aria-pressed` e anúncio da mudança; alvo mínimo de `48 × 48 px`; foco visível por teclado; ordem de tabulação marca → Sol/Lua → WhatsApp → conteúdo.
+
+### Anatomia do cabeçalho no tema escuro
+
+- **Desktop (`1280px`, pranchas `06` e `07`):** botão Sol/Lua de `48 × 48 px` em `x=926, y=62`, entre o divisor da marca (`x=912`) e o CTA WhatsApp de `236 × 48 px` em `x=984` (borda direita em `1220`). O CTA foi deslocado para a esquerda mantendo o alinhamento à direita; a marca e a sublinha dourada ficam intactas.
+- **Mobile (`375px`, pranchas `08` e `09`, especificado em `06b`):** linha de ação com o texto de apoio à esquerda (largura `140px`), o botão Sol/Lua de `48 × 48 px` em `x=164, y=100` e o CTA WhatsApp de `139 × 48 px` em `x=220`, com **8px de folga de cada lado** e margens de `16px`. A marca permanece com `19px` e o símbolo de `20px`; o botão de tema **não divide espaço com a marca** e o CTA segue como o único bloco verde cheio da linha. O cabeçalho escuro tem `156px` de altura (o claro tem `147px`), então o corpo da página foi deslocado `9px` para baixo a partir do Hero, mantendo respiro e sem sobreposição.
+
+### Estados do tema escuro (prancha `10`)
+
+- **Botão Sol/Lua:** no escuro — normal (`#102A20` / borda `#3A5F4B` / ícone `#F2C14E`), hover (`#16382A` / `#4E7C63` / `#FFD166`), pressionado/ativo (`#0A1A12` / `#5A7F69` / `#F2C14E`) e foco visível (anel externo de `2px` em `#F2C14E` com `2px` de folga). No claro — normal (`#FFFDF6` / `#2A362D` / Lua `#133A22`) e foco visível (anel `2px` `#B87D00`, 3,2:1 sobre o creme).
+- **CTAs WhatsApp:** normal (`#15803D`, texto `#FFFFFF`, 48px de altura); hover (borda `#F2C14E` e seta `#FFD166`, mantendo 5,0:1); pressionado (`#0E6A32`, 6,7:1); foco visível (anel `2px` `#F2C14E` com `2px` de folga). Cartões de variedade usam `44px` no desktop e `46px` no mobile.
+- **Cópia de telefone — sucesso:** check em verde-folha `#7FD49A` e mensagem “Número copiado! Cole no WhatsApp.”, com o telefone `(11) 98842-7310` sempre visível em ticket de topo dourado.
+- **Erro / fallback de contato:** caixa com barra âmbar `#F0A52E`, título “Copie o número ou ligue direto”, telefone em dourado e ação “Abrir WhatsApp Web”; nunca deixa o visitante sem saída.
+- **Loading:** barras finas de esqueleto, spinner dourado e CTA desabilitado “Aguardando cotação…” com `aria-busy`, sem travar a navegação.
+- **Empty:** ícone de busca com risco, título “Nenhuma variedade encontrada”, texto de apoio e ação “Ver as 5 variedades” com respiro até a borda do cartão, sem sobreposição.
+
+### Design System do tema escuro (prancha `12`)
+
+- **Botão Sol/Lua:** `48 × 48 px`, raio `2px`, ícone de `24px`, borda `1px`; anel de foco `2px` + `2px` de folga.
+- **CTAs:** WhatsApp primário (`#15803D`, texto `#FFFFFF`), cartão de variedade (`44/46px`), apoio em superfície verde (`#1B4A33` com borda `#3A6B53`), CTA dourado (`#F2C14E` com texto `#0B1F17`, 10,2:1) e secundário de contorno (linha `1px` `#3A5F4B`).
+- **Alternador de perfil:** Atacado ativo em `#1B4A33` com barra dourada `#F2C14E`; Varejo ativo em `#F2C14E` com texto `#0B1F17`; inativos em `#0B1F17` com linha `#2E5441` e ponto vazado.
+- **Selos de maturação:** fundo tingido + borda `1px` + ponto colorido + texto claro; nunca dependem só da cor.
+- **Tags, listas e tipografia:** etiquetas em ouro ou verde-folha; listas editoriais com linhas de `1px` em `#2E5441` / `#244434` e setas em `#F2ECDC`; Fraunces `600/700` em `19–42px` e Plus Jakarta Sans `400–700` em `9.5–15px`; ticket de contato com topo dourado e superfícies em camadas (`#0E281D` → `#102A20` → `#0E281D`).
+
+### Critérios de aceite da Issue #14 × evidência de design
+
+| Critério | Evidência nas pranchas escuras |
+| :--- | :--- |
+| 1. Preferência automática do aparelho | Comportamento especificado acima e reforçado no rodapé das pranchas `11` e `12`; a implementação deve usar `prefers-color-scheme` quando não houver escolha salva |
+| 2. Alternância manual e memória da escolha | Botão Sol/Lua nas pranchas `06`, `06b`, `07`, `08`, `09`, `10` e `12`; estados e rótulos de ação documentados |
+| 3. Leitura e identidade visual preservadas | Todas as seções de `06`/`07`/`08`/`09` mantêm copy, fotos reais, selos, CTAs, telefone e FAQ; contrastes verificados na prancha `11` |
+| 4. Cabeçalho equilibrado em mobile e desktop | Desktop `06`/`07`: toggle `48×48` entre marca e CTA `236×48`; Mobile `06b`/`08`/`09`: toggle `48×48` entre apoio e CTA `139×48`, com 8px de folga de cada lado e marca intacta |
+
 ## Responsividade e Dispositivos
 
 - **Prioridade:** `mobile-first`
@@ -150,3 +250,5 @@ O estilo aprovado para a Landing Page é o **Editorial Agro com linhas finas**: 
 | 1 | 2026-12-18 | Criação inicial do arquivo `Casa da Banana Dourada` no Penpot com 65 Tokens ativos, página exclusiva de Tokens, página exclusiva de Design System e 5 pranchas responsivas (Desktop Atacado/Varejo, Mobile Varejo/Atacado e Estados de UI/Fallbacks). | [x] |
 | 2 — Lote 1 | 2026-12-18 | Pranchas `02 - Desktop (1280px) — Editorial Agro (Varejo)`, `03 - Mobile (375px) — Editorial Agro (Varejo)` e `04 - Mobile (375px) — Editorial Agro (Atacado)` reconstruídas no estilo Editorial Agro com linhas finas: grade editorial, blocos 50/50, linhas de `1px`, quinas retas, sem sombra, fotos reais, alternador Atacado/Varejo com estado ativo, preços de referência por kg/penca, logística de retirada/delivery local e rodapé completo com respiro inferior. Corrigidas quebras de headline do Hero, título da seção "Como pedir em 3 passos", descrição do PASSO 2 e metadados do catálogo no mobile. | [x] |
 | 2 — Lote 2 | 2026-12-18 | Prancha `05 - Estados`: corrigida a sobreposição do cartão interno do bloco `Empty` sobre a última linha do texto introdutório e prancha convertida a quinas retas e sem sombra (linhas finas coloridas por estado). Pranchas `00 - Design Tokens` e `00 - Design System` recriadas no estilo Editorial Agro com os componentes e tokens efetivamente usados (65 tokens; `radius.sm = 2px`; demais raios `0px`; sombras zeradas; escala tipográfica `42px` a `10.5px`). `docs/02-ui-flows.md` atualizado na PR #4 (sem merge) e Issue #2 comentada com o resumo e os links do Penpot. | [ ] Aguardando validação do PO/usuário |
+| 14 — Rodada 1 | 2026-12-19 | **Tema Escuro (Verde-floresta noturno):** criadas as pranchas `06 - Desktop (1280px) — Atacado — Tema Escuro` e `06b - Mobile (375px) — Detalhe do Cabeçalho Tema Escuro`; botão Sol/Lua no cabeçalho, fotos reais, todas as seções do Atacado e recorte mobile. | [x] 2026-12-19 |
+| 14 — Rodada 2 | 2026-12-19 | **Tema Escuro replicado e documentado:** pranchas `07` (Desktop Varejo), `08` (Mobile Varejo) e `09` (Mobile Atacado) com botão Sol/Lua `48×48` e CTA `48px`; `10 - Tema Escuro — Estados de UI, Sol/Lua, WhatsApp & Fallbacks`; `11 - Tokens do Tema Escuro` (56 tokens no conjunto separado `Casa da Banana Dourada — Tema Escuro`, 65 tokens claros intactos); `12 - Design System — Tema Escuro`; PNGs `06`–`12` exportados em `exports/`; `docs/02-ui-flows.md` atualizado na PR `docs/issue-14-dark-theme` (sem merge). | [x] 2026-12-19 — aprovado pelo usuário (via PO); parecer favorável do Tech Lead na PR #15 |
