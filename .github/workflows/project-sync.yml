@@ -5,6 +5,9 @@ on:
     types: [opened, labeled, unlabeled, closed, reopened]
   pull_request:
     types: [opened, ready_for_review, closed]
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,7 +15,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: project-sync-${{ github.repository }}-${{ github.event.issue.number || github.event.pull_request.number }}
+  group: project-sync-${{ github.repository }}-${{ github.event.issue.number || github.event.pull_request.number || github.event_name }}
   cancel-in-progress: false
 
 jobs:
@@ -213,6 +216,72 @@ jobs:
               core.info(`Issue #${issueNumber} → ${column}`);
             }
 
+            const CASCADE_MARKER = '<!-- project-sync:cascade -->';
+
+            async function reconcileParent(parentNumber) {
+              const result = await github.graphql(
+                `
+                query($owner: String!, $repo: String!, $number: Int!) {
+                  repository(owner: $owner, name: $repo) {
+                    issue(number: $number) {
+                      number
+                      state
+                      labels(first: 30) { nodes { name } }
+                      subIssues(first: 100) {
+                        nodes { number state labels(first: 30) { nodes { name } } }
+                      }
+                    }
+                  }
+                }
+                `,
+                { owner, repo, number: parentNumber },
+              );
+              const parent = result?.repository?.issue;
+              if (!parent) return;
+              const subs = parent.subIssues?.nodes || [];
+              if (subs.length === 0) return;
+
+              const allDone = subs.every(
+                (sub) =>
+                  sub.state === 'CLOSED' ||
+                  (sub.labels?.nodes || []).some((label) => label.name === 'status:done'),
+              );
+              const parentIsDone = statusLabelsOf(parent.labels?.nodes || []).includes('status:done');
+
+              if (!allDone) {
+                if (parent.state === 'OPEN' && parentIsDone) {
+                  await setStatus(parentNumber, 'status:in-progress');
+                  await syncProject(parentNumber, 'status:in-progress');
+                  core.info(
+                    `Issue Pai #${parentNumber} voltou para status:in-progress (há Sub-issue não concluída).`,
+                  );
+                }
+                return;
+              }
+
+              if (!parentIsDone) {
+                await setStatus(parentNumber, 'status:done');
+                await setRole(parentNumber, null);
+              }
+              await syncProject(parentNumber, 'status:done');
+
+              const comments = await github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number: parentNumber,
+                per_page: 100,
+              });
+              if (comments.some((comment) => (comment.body || '').includes(CASCADE_MARKER))) return;
+
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: parentNumber,
+                body: `${CASCADE_MARKER}\nTodas as Sub-issues de #${parentNumber} foram concluídas. A Issue Pai foi movida para \`status:done\` (coluna Done). **Tech Lead / QA:** validar a entrega ponta a ponta contra os critérios de aceite da Issue Pai; se algo falhar, reabra a Sub-issue ou acione o Tech Lead.`,
+              });
+              core.info(`Issue Pai #${parentNumber} movida para status:done com comentário de cascata.`);
+            }
+
             async function cascadeFrom(issueNumber) {
               const parentResult = await github.graphql(
                 `
@@ -228,48 +297,38 @@ jobs:
               );
               const parent = parentResult?.repository?.issue?.parent;
               if (!parent) return;
+              await reconcileParent(parent.number);
+            }
 
-              const subsResult = await github.graphql(
-                `
-                query($owner: String!, $repo: String!, $number: Int!) {
-                  repository(owner: $owner, name: $repo) {
-                    issue(number: $number) {
-                      number
-                      subIssues(first: 100) {
-                        nodes { number state labels(first: 30) { nodes { name } } }
+            async function reconcileOpenParents() {
+              let hasNextPage = true;
+              let cursor = null;
+              const searchQuery = `repo:${owner}/${repo} is:issue is:open`;
+              while (hasNextPage) {
+                const result = await github.graphql(
+                  `
+                  query($searchQuery: String!, $cursor: String) {
+                    search(query: $searchQuery, type: ISSUE, first: 50, after: $cursor) {
+                      pageInfo { hasNextPage endCursor }
+                      nodes {
+                        ... on Issue {
+                          number
+                          subIssuesSummary { total }
+                        }
                       }
                     }
                   }
+                  `,
+                  { searchQuery, cursor },
+                );
+                const search = result?.search;
+                for (const node of search?.nodes || []) {
+                  if (!node || !node.subIssuesSummary || node.subIssuesSummary.total === 0) continue;
+                  await reconcileParent(node.number);
                 }
-                `,
-                { owner, repo, number: parent.number },
-              );
-              const subs = subsResult?.repository?.issue?.subIssues?.nodes || [];
-              if (subs.length === 0) return;
-
-              const allDone = subs.every(
-                (sub) =>
-                  sub.state === 'CLOSED' ||
-                  (sub.labels?.nodes || []).some((label) => label.name === 'status:done'),
-              );
-              if (!allDone) return;
-
-              const marker = '<!-- project-sync:cascade -->';
-              const comments = await github.paginate(github.rest.issues.listComments, {
-                owner,
-                repo,
-                issue_number: parent.number,
-                per_page: 100,
-              });
-              if (comments.some((comment) => (comment.body || '').includes(marker))) return;
-
-              await github.rest.issues.createComment({
-                owner,
-                repo,
-                issue_number: parent.number,
-                body: `${marker}\nTodas as Sub-issues de #${parent.number} foram concluídas. **Tech Lead / QA:** validar a entrega ponta a ponta contra os critérios de aceite da Issue Pai e seguir o fluxo.`,
-              });
-              core.info(`Comentário de cascata adicionado na Issue Pai #${parent.number}.`);
+                hasNextPage = Boolean(search?.pageInfo?.hasNextPage);
+                cursor = search?.pageInfo?.endCursor || null;
+              }
             }
 
             function parseLinkedIssues(body) {
@@ -297,6 +356,7 @@ jobs:
                   statuses = [target];
                 }
                 await syncProject(issue.number, statuses[0]);
+                await cascadeFrom(issue.number);
                 return;
               }
 
@@ -305,19 +365,20 @@ jobs:
                 if (label.startsWith('status:') && STATUS_LABELS.includes(label)) {
                   await setStatus(issue.number, label);
                   await syncProject(issue.number, label);
-                  if (label === 'status:done') await cascadeFrom(issue.number);
                 } else {
                   const statuses = statusLabelsOf(issue.labels);
                   if (statuses.length === 1 && STATUS_LABELS.includes(statuses[0])) {
                     await syncProject(issue.number, statuses[0]);
                   }
                 }
+                await cascadeFrom(issue.number);
                 return;
               }
 
               if (action === 'unlabeled') {
                 const statuses = statusLabelsOf(issue.labels);
                 if (statuses.length === 1) await syncProject(issue.number, statuses[0]);
+                await cascadeFrom(issue.number);
                 return;
               }
 
@@ -335,6 +396,7 @@ jobs:
                   await setStatus(issue.number, 'status:in-progress');
                   await syncProject(issue.number, 'status:in-progress');
                 }
+                await cascadeFrom(issue.number);
               }
             }
 
@@ -388,6 +450,8 @@ jobs:
               await handleIssueEvent();
             } else if (context.eventName === 'pull_request') {
               await handlePullRequestEvent();
+            } else if (context.eventName === 'schedule' || context.eventName === 'workflow_dispatch') {
+              await reconcileOpenParents();
             } else {
               core.info(`Evento ignorado: ${context.eventName}`);
             }
