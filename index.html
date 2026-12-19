@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <script src="profiles.js" defer></script>
+  <script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip button" href="#conteudo">Pular para o conteúdo</a>
@@ -19,13 +20,14 @@
           <a href="#catalogo">Safra &amp; variedades</a><a href="#maturacao">Maturação</a>
           <a href="#origem">Estufa &amp; origem</a><a href="#logistica">Logística</a><a href="#perguntas">Perguntas</a>
         </nav>
-        <span class="eyebrow">Colheita 48h · Jundiaí / SP</span>
+        <div class="top-contact"><span class="eyebrow">Colheita 48h · Jundiaí / SP</span><a class="phone" href="tel:+5511988427310">(11) 98842-7310</a></div>
       </div>
     </div>
     <div class="wrap masthead">
       <p class="eyebrow mast-note">Entreposto &amp; climatização própria<br>Atacado regional e varejo local</p>
       <p class="brand"><span aria-hidden="true">❧</span> Casa da Banana Dourada</p>
-      <a class="button forest" href="#contato">Contato <span aria-hidden="true">→</span></a>
+      <div class="quick-contact"><a class="button forest" data-profile="atacado" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa.">WhatsApp Atacado <span aria-hidden="true">→</span></a>
+<a class="button forest" data-profile="varejo" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29.%20Quais%20s%C3%A3o%20os%20pre%C3%A7os%20de%20refer%C3%AAncia%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20dispon%C3%ADveis%20hoje%3F">WhatsApp Varejo <span aria-hidden="true">→</span></a></div>
     </div>
   </header>
   <main id="conteudo" tabindex="-1">
@@ -36,8 +38,8 @@
           <h1 id="titulo">Bananas frescas no <em>ponto exato</em> para a sua banca ou sua família.</h1>
           <p>Abastecemos mercados, sacolões, padarias e restaurantes com caixas climatizadas e rota regional, além de venda direta por quilo ou penca para famílias da região.</p>
           <div class="actions">
-            <a class="button primary" href="#contato" data-profile="atacado">Cotação Atacado <span aria-hidden="true">→</span></a>
-            <a class="button primary" href="#contato" data-profile="varejo">Pedido Varejo <span aria-hidden="true">→</span></a>
+            <a class="button primary" data-profile="atacado" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa.">Cotação Atacado no WhatsApp <span aria-hidden="true">→</span></a>
+            <a class="button primary" data-profile="varejo" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29.%20Quais%20s%C3%A3o%20os%20pre%C3%A7os%20de%20refer%C3%AAncia%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedido Varejo no WhatsApp <span aria-hidden="true">→</span></a>
             <a class="button outline" href="#catalogo">Ver safra &amp; catálogo <span aria-hidden="true">↓</span></a>
           </div>
         </div>
@@ -149,7 +151,15 @@
             <p data-profile="atacado">Montamos cargas mistas com pontos Verde, De vez e Madura para abastecer sua banca.</p>
             <p data-profile="varejo">Monte uma sacola mista com bananas para hoje e para os próximos dias.</p>
             <p>Consulte a disponibilidade de um ponto ou volume específico com nossa equipe.</p>
-            <a class="button outline" href="#contato">Consultar disponibilidade <span aria-hidden="true">→</span></a>
+            <div class="contact inline-contact">
+          <h3>WhatsApp e telefone</h3>
+          <a class="phone" href="tel:+5511988427310">(11) 98842-7310</a>
+          <p>Se o WhatsApp não abrir, ligue ou copie o número manualmente.</p>
+          <button class="button outline" type="button" data-copy-phone hidden>Copiar número</button>
+          <p class="copy-feedback" role="status"></p>
+            </div>
+            <a class="button forest" data-profile="atacado" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20para%20uma%20carga%20mista.%20Quais%20variedades%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%3F">Cotar carga mista <span aria-hidden="true">→</span></a>
+            <a class="button forest" data-profile="varejo" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20de%20uma%20sacola%20mista%20%28kg%20ou%20penca%29.%20Quais%20variedades%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%3F">Pedir sacola mista <span aria-hidden="true">→</span></a>
           </aside>
           </div>
         </div>
@@ -186,14 +196,14 @@
         <p class="eyebrow">Atacado · Entrega regional</p>
         <h2>Rotas programadas para o seu comércio</h2>
         <ul><li>Entregas de terça a sábado para comércios em um raio de 60 km.</li><li>A partir de 1 caixa fechada, com reposição recorrente combinada pelo WhatsApp.</li></ul>
-        <a class="button outline" href="#contato" data-profile="atacado">Consultar rota regional <span aria-hidden="true">→</span></a>
+        <a class="button outline" data-profile="atacado" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa.%20Tamb%C3%A9m%20gostaria%20de%20consultar%20a%20rota%20regional.">Consultar rota regional <span aria-hidden="true">→</span></a>
         <button class="outline" type="button" data-jump="atacado" hidden>Ver catálogo Atacado <span aria-hidden="true">→</span></button>
       </div>
       <div class="inset section logistics-card retail" data-logistics="varejo">
         <p class="eyebrow">Varejo · Retirada &amp; delivery local</p>
         <h2>Retirada no galpão ou entrega no bairro</h2>
         <ul><li>Retire no Galpão 12 ou consulte entrega nos bairros atendidos.</li><li>A partir de 1 kg ou 1 penca. Confirme taxa e horário pelo WhatsApp.</li></ul>
-        <a class="button outline" href="#contato" data-profile="varejo">Consultar retirada ou entrega <span aria-hidden="true">→</span></a>
+        <a class="button outline" data-profile="varejo" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29.%20Quais%20s%C3%A3o%20os%20pre%C3%A7os%20de%20refer%C3%AAncia%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20dispon%C3%ADveis%20hoje%3F%20Como%20funciona%20a%20retirada%20ou%20a%20entrega%20local%3F">Consultar retirada ou entrega <span aria-hidden="true">→</span></a>
         <button class="outline" type="button" data-jump="varejo" hidden>Ver catálogo Varejo <span aria-hidden="true">→</span></button>
       </div>
     </section>
@@ -225,6 +235,11 @@
       <div class="contact">
         <h3>WhatsApp e telefone</h3>
         <a class="phone" href="tel:+5511988427310">(11) 98842-7310</a>
+          <p>Se o WhatsApp não abrir, ligue ou copie o número manualmente.</p>
+          <button class="button outline" type="button" data-copy-phone hidden>Copiar número</button>
+          <p class="copy-feedback" role="status"></p>
+        <div class="actions"><a class="button gold" data-profile="atacado" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa.">Iniciar conversa de Atacado <span aria-hidden="true">→</span></a>
+<a class="button gold" data-profile="varejo" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29.%20Quais%20s%C3%A3o%20os%20pre%C3%A7os%20de%20refer%C3%AAncia%20e%20pontos%20de%20matura%C3%A7%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Iniciar conversa de Varejo <span aria-hidden="true">→</span></a></div>
       </div>
     </div>
   </footer>
