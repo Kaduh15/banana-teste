@@ -1,0 +1,48 @@
+{
+  "atacado": {
+    "url": "file://<repo>/index.html",
+    "fontsStatus": "loaded",
+    "h1Font": "Fraunces, Georgia, serif",
+    "h1Loaded": true,
+    "h1Lines": 3,
+    "blocks": {
+      "hero": 520,
+      "origem": 520,
+      "atacado_logistica": 520,
+      "varejo_logistica": 519,
+      "depoimentos": 520,
+      "faq": 519
+    },
+    "scrollWidth": 2560,
+    "clientWidth": 2560,
+    "horizontalOverflow": false,
+    "figcaptionTop": 1081.25,
+    "figcaptionVisibleIn987Fold": false,
+    "heroImageRenderedW": 1279,
+    "heroImageNaturalW": 600,
+    "screenshot": "evidencias/issue-11/after-atacado-2560x987-file.jpg"
+  },
+  "varejo": {
+    "url": "file://<repo>/index.html",
+    "fontsStatus": "loaded",
+    "h1Font": "Fraunces, Georgia, serif",
+    "h1Loaded": true,
+    "h1Lines": 3,
+    "blocks": {
+      "hero": 520,
+      "origem": 520,
+      "atacado_logistica": 520,
+      "varejo_logistica": 519,
+      "depoimentos": 520,
+      "faq": 519
+    },
+    "scrollWidth": 2560,
+    "clientWidth": 2560,
+    "horizontalOverflow": false,
+    "figcaptionTop": 1081.25,
+    "figcaptionVisibleIn987Fold": false,
+    "heroImageRenderedW": 1279,
+    "heroImageNaturalW": 600,
+    "screenshot": "evidencias/issue-11/after-varejo-2560x987-file.jpg"
+  }
+}

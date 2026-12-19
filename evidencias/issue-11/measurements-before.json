@@ -1,0 +1,2516 @@
+{
+  "mode": "before",
+  "baseUrl": "http://127.0.0.1:8775/index.html",
+  "captures": [
+    "before-atacado-1440-full.jpg",
+    "before-atacado-1920-full.jpg",
+    "before-atacado-2560-full.jpg",
+    "before-atacado-2560-detail-hero.jpg",
+    "before-atacado-2560-detail-origem.jpg",
+    "before-atacado-2560-detail-atacado_logistica.jpg",
+    "before-atacado-2560-detail-varejo_logistica.jpg",
+    "before-atacado-2560-detail-depoimentos.jpg",
+    "before-atacado-2560-detail-faq.jpg",
+    "before-atacado-2560x987-fold.jpg",
+    "before-varejo-1440-full.jpg",
+    "before-varejo-1920-full.jpg",
+    "before-varejo-2560-full.jpg",
+    "before-varejo-2560-detail-hero.jpg",
+    "before-varejo-2560-detail-origem.jpg",
+    "before-varejo-2560-detail-atacado_logistica.jpg",
+    "before-varejo-2560-detail-varejo_logistica.jpg",
+    "before-varejo-2560-detail-depoimentos.jpg",
+    "before-varejo-2560-detail-faq.jpg",
+    "before-varejo-2560x987-fold.jpg"
+  ],
+  "measurements": {
+    "atacado": [
+      {
+        "width": 360,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 360,
+          "clientWidth": 360,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 360,
+          "bodyScrollWidth": 360,
+          "docScrollHeight": 7909,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 417.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "origem": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 365.53,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "varejo_logistica": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 451.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "faq": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 372.48,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          }
+        },
+        "heroImage": {
+          "renderedW": 360,
+          "renderedH": 270,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.6,
+          "figcaptionTopAtScroll0": 969.77,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 328,
+          "renderedH": 152.55,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 16,
+            "right": 344,
+            "width": 328,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 16,
+            "right": 344,
+            "width": 328,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 360,
+            "bodyScrollWidth": 360,
+            "docScrollHeight": 7855,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 375,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 375,
+          "clientWidth": 375,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "docScrollHeight": 7714,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 417.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "origem": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 372.52,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "varejo_logistica": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 430.44,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "faq": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 342.95,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          }
+        },
+        "heroImage": {
+          "renderedW": 375,
+          "renderedH": 281.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.63,
+          "figcaptionTopAtScroll0": 963.58,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 343,
+          "renderedH": 159.53,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 375,
+            "bodyScrollWidth": 375,
+            "docScrollHeight": 7660,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 768,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 768,
+          "clientWidth": 768,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "docScrollHeight": 4290,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 417.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "origem": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 449.97,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 352.17,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "varejo_logistica": {
+            "left": 384,
+            "right": 768,
+            "width": 384,
+            "height": 352.17,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 319,
+            "contentLeft": 417,
+            "contentRight": 736
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 451.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "faq": {
+            "left": 384,
+            "right": 768,
+            "width": 384,
+            "height": 451.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 319,
+            "contentLeft": 417,
+            "contentRight": 736
+          }
+        },
+        "heroImage": {
+          "renderedW": 383,
+          "renderedH": 476.48,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.64,
+          "figcaptionTopAtScroll0": 598.48,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 320,
+          "renderedH": 148.83,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 32,
+            "right": 352,
+            "width": 320,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 32,
+            "right": 352,
+            "width": 320,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 768,
+            "bodyScrollWidth": 768,
+            "docScrollHeight": 4290,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1280,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1280,
+          "clientWidth": 1280,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "docScrollHeight": 3539,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 3,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 441.05,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 433.92,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 302.14,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 640,
+            "right": 1280,
+            "width": 640,
+            "height": 302.14,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 519,
+            "contentLeft": 701,
+            "contentRight": 1220
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 401.33,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 640,
+            "right": 1280,
+            "width": 640,
+            "height": 401.33,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 519,
+            "contentLeft": 701,
+            "contentRight": 1220
+          }
+        },
+        "heroImage": {
+          "renderedW": 639,
+          "renderedH": 479.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.07,
+          "figcaptionTopAtScroll0": 601.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 520,
+          "renderedH": 241.86,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 60,
+            "right": 314,
+            "width": 254,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 326,
+            "right": 580,
+            "width": 254,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 1280,
+            "bodyScrollWidth": 1280,
+            "docScrollHeight": 3539,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1440,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1440,
+          "clientWidth": 1440,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "docScrollHeight": 3591,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 4,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 518.48,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 396.7,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 331.25,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 720,
+            "right": 1440,
+            "width": 720,
+            "height": 331.25,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 439,
+            "contentLeft": 861,
+            "contentRight": 1300
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 401.33,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 720,
+            "right": 1440,
+            "width": 720,
+            "height": 401.33,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 439,
+            "contentLeft": 861,
+            "contentRight": 1300
+          }
+        },
+        "heroImage": {
+          "renderedW": 719,
+          "renderedH": 539.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.2,
+          "figcaptionTopAtScroll0": 661.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 440,
+          "renderedH": 204.64,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 140,
+            "right": 354,
+            "width": 214,
+            "height": 58.38,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 366,
+            "right": 580,
+            "width": 214,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 4,
+          "scroll": {
+            "docScrollWidth": 1440,
+            "bodyScrollWidth": 1440,
+            "docScrollHeight": 3591,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1920,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1920,
+          "clientWidth": 1920,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "docScrollHeight": 4274,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 9,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 832.64,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 406.06,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 473.16,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 960,
+            "right": 1920,
+            "width": 960,
+            "height": 473.16,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 199,
+            "contentLeft": 1341,
+            "contentRight": 1540
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 618.73,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 960,
+            "right": 1920,
+            "width": 960,
+            "height": 618.73,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 199,
+            "contentLeft": 1341,
+            "contentRight": 1540
+          }
+        },
+        "heroImage": {
+          "renderedW": 959,
+          "renderedH": 853.41,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.6,
+          "figcaptionTopAtScroll0": 975.41,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 200,
+          "renderedH": 93.02,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 380,
+            "right": 580,
+            "width": 200,
+            "height": 58.38,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 380,
+            "right": 580,
+            "width": 200,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 9,
+          "scroll": {
+            "docScrollWidth": 1920,
+            "bodyScrollWidth": 1920,
+            "docScrollHeight": 4274,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 2320,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 2320,
+          "clientWidth": 2320,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 2321,
+          "bodyScrollWidth": 2321,
+          "docScrollHeight": 6924,
+          "horizontalOverflow": true
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 12,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1469.67,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 743.31,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1024.05,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 1160,
+            "right": 2321,
+            "width": 1161,
+            "height": 1024.05,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1741,
+            "contentRight": 1741
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1743.97,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 1160,
+            "right": 2321,
+            "width": 1161,
+            "height": 1743.97,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1741,
+            "contentRight": 1741
+          }
+        },
+        "heroImage": {
+          "renderedW": 1159,
+          "renderedH": 1490.44,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.93,
+          "figcaptionTopAtScroll0": 1612.44,
+          "figcaptionVisibleAtScroll0Within987": false
+        },
+        "originImage": {
+          "renderedW": 0,
+          "renderedH": 0,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": false
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 580,
+            "right": 698.67,
+            "width": 118.67,
+            "height": 90.75,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 580,
+            "right": 687.45,
+            "width": 107.45,
+            "height": 74.56,
+            "visible": true
+          }
+        ],
+        "clippedCount": 2,
+        "clippedSample": [
+          {
+            "tag": "DIV",
+            "cls": "inset section logistics-card retail",
+            "left": 1160,
+            "right": 2321
+          },
+          {
+            "tag": "SECTION",
+            "cls": "inset section faq",
+            "left": 1160,
+            "right": 2321
+          }
+        ],
+        "faqClosed": {
+          "h1Lines": 12,
+          "scroll": {
+            "docScrollWidth": 2321,
+            "bodyScrollWidth": 2321,
+            "docScrollHeight": 6924,
+            "horizontalOverflow": true
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 2560,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 2560,
+          "clientWidth": 2560,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 2681,
+          "bodyScrollWidth": 2681,
+          "docScrollHeight": 6924,
+          "horizontalOverflow": true
+        },
+        "activeProfile": "atacado",
+        "h1Lines": 12,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1469.67,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "origem": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 743.31,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1024.05,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "varejo_logistica": {
+            "left": 1280,
+            "right": 2681,
+            "width": 1401,
+            "height": 1024.05,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1981,
+            "contentRight": 1981
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1743.97,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "faq": {
+            "left": 1280,
+            "right": 2681,
+            "width": 1401,
+            "height": 1743.97,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1981,
+            "contentRight": 1981
+          }
+        },
+        "heroImage": {
+          "renderedW": 1279,
+          "renderedH": 1490.44,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 2.13,
+          "figcaptionTopAtScroll0": 1612.44,
+          "figcaptionVisibleAtScroll0Within987": false
+        },
+        "originImage": {
+          "renderedW": 0,
+          "renderedH": 0,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": false
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 700,
+            "right": 818.67,
+            "width": 118.67,
+            "height": 90.75,
+            "visible": true
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 700,
+            "right": 807.45,
+            "width": 107.45,
+            "height": 74.56,
+            "visible": true
+          }
+        ],
+        "clippedCount": 2,
+        "clippedSample": [
+          {
+            "tag": "DIV",
+            "cls": "inset section logistics-card retail",
+            "left": 1280,
+            "right": 2681
+          },
+          {
+            "tag": "SECTION",
+            "cls": "inset section faq",
+            "left": 1280,
+            "right": 2681
+          }
+        ],
+        "faqClosed": {
+          "h1Lines": 12,
+          "scroll": {
+            "docScrollWidth": 2681,
+            "bodyScrollWidth": 2681,
+            "docScrollHeight": 6924,
+            "horizontalOverflow": true
+          },
+          "contentWidthsEqual": true
+        }
+      }
+    ],
+    "varejo": [
+      {
+        "width": 360,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 360,
+          "clientWidth": 360,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 360,
+          "bodyScrollWidth": 360,
+          "docScrollHeight": 7831,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 417.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "origem": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 365.53,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "varejo_logistica": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 451.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          },
+          "faq": {
+            "left": 0,
+            "right": 360,
+            "width": 360,
+            "height": 372.48,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 328,
+            "contentLeft": 16,
+            "contentRight": 344
+          }
+        },
+        "heroImage": {
+          "renderedW": 360,
+          "renderedH": 270,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.6,
+          "figcaptionTopAtScroll0": 280.77,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 328,
+          "renderedH": 152.55,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 16,
+            "right": 344,
+            "width": 328,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 16,
+            "right": 344,
+            "width": 328,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 360,
+            "bodyScrollWidth": 360,
+            "docScrollHeight": 7777,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 375,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 375,
+          "clientWidth": 375,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "docScrollHeight": 7727,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 417.36,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "origem": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 372.52,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "varejo_logistica": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 352.17,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 430.44,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          },
+          "faq": {
+            "left": 0,
+            "right": 375,
+            "width": 375,
+            "height": 342.95,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 343,
+            "contentLeft": 16,
+            "contentRight": 359
+          }
+        },
+        "heroImage": {
+          "renderedW": 375,
+          "renderedH": 281.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.63,
+          "figcaptionTopAtScroll0": 286.58,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 343,
+          "renderedH": 159.53,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 16,
+            "right": 359,
+            "width": 343,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 375,
+            "bodyScrollWidth": 375,
+            "docScrollHeight": 7673,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 768,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 768,
+          "clientWidth": 768,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "docScrollHeight": 4334,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 3,
+        "h1FontSize": "29px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 417.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "origem": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 449.97,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 352.17,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "varejo_logistica": {
+            "left": 384,
+            "right": 768,
+            "width": 384,
+            "height": 352.17,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 319,
+            "contentLeft": 417,
+            "contentRight": 736
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 384,
+            "width": 384,
+            "height": 451.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 320,
+            "contentLeft": 32,
+            "contentRight": 352
+          },
+          "faq": {
+            "left": 384,
+            "right": 768,
+            "width": 384,
+            "height": 451.36,
+            "paddingLeft": 32,
+            "paddingRight": 32,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 319,
+            "contentLeft": 417,
+            "contentRight": 736
+          }
+        },
+        "heroImage": {
+          "renderedW": 383,
+          "renderedH": 476.48,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 0.64,
+          "figcaptionTopAtScroll0": 598.48,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 320,
+          "renderedH": 148.83,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 32,
+            "right": 352,
+            "width": 320,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 32,
+            "right": 352,
+            "width": 320,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 768,
+            "bodyScrollWidth": 768,
+            "docScrollHeight": 4334,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1280,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1280,
+          "clientWidth": 1280,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "docScrollHeight": 3560,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 3,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 441.05,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 433.92,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 302.14,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 640,
+            "right": 1280,
+            "width": 640,
+            "height": 302.14,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 519,
+            "contentLeft": 701,
+            "contentRight": 1220
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 640,
+            "width": 640,
+            "height": 401.33,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 520,
+            "contentLeft": 60,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 640,
+            "right": 1280,
+            "width": 640,
+            "height": 401.33,
+            "paddingLeft": 60,
+            "paddingRight": 60,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 519,
+            "contentLeft": 701,
+            "contentRight": 1220
+          }
+        },
+        "heroImage": {
+          "renderedW": 639,
+          "renderedH": 479.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.07,
+          "figcaptionTopAtScroll0": 601.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 520,
+          "renderedH": 241.86,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 60,
+            "right": 314,
+            "width": 254,
+            "height": 48,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 326,
+            "right": 580,
+            "width": 254,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 3,
+          "scroll": {
+            "docScrollWidth": 1280,
+            "bodyScrollWidth": 1280,
+            "docScrollHeight": 3560,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1440,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1440,
+          "clientWidth": 1440,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "docScrollHeight": 3612,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 4,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 518.48,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 396.7,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 331.25,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 720,
+            "right": 1440,
+            "width": 720,
+            "height": 331.25,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 439,
+            "contentLeft": 861,
+            "contentRight": 1300
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 720,
+            "width": 720,
+            "height": 401.33,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 440,
+            "contentLeft": 140,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 720,
+            "right": 1440,
+            "width": 720,
+            "height": 401.33,
+            "paddingLeft": 140,
+            "paddingRight": 140,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 439,
+            "contentLeft": 861,
+            "contentRight": 1300
+          }
+        },
+        "heroImage": {
+          "renderedW": 719,
+          "renderedH": 539.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.2,
+          "figcaptionTopAtScroll0": 661.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 440,
+          "renderedH": 204.64,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 140,
+            "right": 354,
+            "width": 214,
+            "height": 58.38,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 366,
+            "right": 580,
+            "width": 214,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 4,
+          "scroll": {
+            "docScrollWidth": 1440,
+            "bodyScrollWidth": 1440,
+            "docScrollHeight": 3612,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 1920,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 1920,
+          "clientWidth": 1920,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "docScrollHeight": 4300,
+          "horizontalOverflow": false
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 9,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 832.64,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 406.06,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 478.88,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 960,
+            "right": 1920,
+            "width": 960,
+            "height": 478.88,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 199,
+            "contentLeft": 1341,
+            "contentRight": 1540
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 960,
+            "width": 960,
+            "height": 618.73,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 200,
+            "contentLeft": 380,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 960,
+            "right": 1920,
+            "width": 960,
+            "height": 618.73,
+            "paddingLeft": 380,
+            "paddingRight": 380,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 199,
+            "contentLeft": 1341,
+            "contentRight": 1540
+          }
+        },
+        "heroImage": {
+          "renderedW": 959,
+          "renderedH": 853.41,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.6,
+          "figcaptionTopAtScroll0": 402.41,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 200,
+          "renderedH": 93.02,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": true
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 380,
+            "right": 580,
+            "width": 200,
+            "height": 58.38,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 380,
+            "right": 580,
+            "width": 200,
+            "height": 48,
+            "visible": true
+          }
+        ],
+        "clippedCount": 0,
+        "clippedSample": [],
+        "faqClosed": {
+          "h1Lines": 9,
+          "scroll": {
+            "docScrollWidth": 1920,
+            "bodyScrollWidth": 1920,
+            "docScrollHeight": 4300,
+            "horizontalOverflow": false
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 2320,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 2320,
+          "clientWidth": 2320,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 2321,
+          "bodyScrollWidth": 2321,
+          "docScrollHeight": 6945,
+          "horizontalOverflow": true
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 12,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1453.48,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "origem": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 743.31,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1040.23,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "varejo_logistica": {
+            "left": 1160,
+            "right": 2321,
+            "width": 1161,
+            "height": 1040.23,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1741,
+            "contentRight": 1741
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 1160,
+            "width": 1160,
+            "height": 1743.97,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 580,
+            "contentRight": 580
+          },
+          "faq": {
+            "left": 1160,
+            "right": 2321,
+            "width": 1161,
+            "height": 1743.97,
+            "paddingLeft": 580,
+            "paddingRight": 580,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1741,
+            "contentRight": 1741
+          }
+        },
+        "heroImage": {
+          "renderedW": 1159,
+          "renderedH": 1474.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 1.93,
+          "figcaptionTopAtScroll0": 386.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 0,
+          "renderedH": 0,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": false
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 580,
+            "right": 698.69,
+            "width": 118.69,
+            "height": 74.56,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 580,
+            "right": 687.45,
+            "width": 107.45,
+            "height": 74.56,
+            "visible": true
+          }
+        ],
+        "clippedCount": 2,
+        "clippedSample": [
+          {
+            "tag": "DIV",
+            "cls": "inset section logistics-card retail is-a",
+            "left": 1160,
+            "right": 2321
+          },
+          {
+            "tag": "SECTION",
+            "cls": "inset section faq",
+            "left": 1160,
+            "right": 2321
+          }
+        ],
+        "faqClosed": {
+          "h1Lines": 12,
+          "scroll": {
+            "docScrollWidth": 2321,
+            "bodyScrollWidth": 2321,
+            "docScrollHeight": 6945,
+            "horizontalOverflow": true
+          },
+          "contentWidthsEqual": true
+        }
+      },
+      {
+        "width": 2560,
+        "height": 987,
+        "viewport": {
+          "innerWidth": 2560,
+          "clientWidth": 2560,
+          "clientHeight": 987
+        },
+        "scroll": {
+          "docScrollWidth": 2681,
+          "bodyScrollWidth": 2681,
+          "docScrollHeight": 6945,
+          "horizontalOverflow": true
+        },
+        "activeProfile": "varejo",
+        "h1Lines": 12,
+        "h1FontSize": "42px",
+        "blocks": {
+          "hero": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1453.48,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "origem": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 743.31,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "atacado_logistica": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1040.23,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "varejo_logistica": {
+            "left": 1280,
+            "right": 2681,
+            "width": 1401,
+            "height": 1040.23,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1981,
+            "contentRight": 1981
+          },
+          "depoimentos": {
+            "left": 0,
+            "right": 1400,
+            "width": 1400,
+            "height": 1743.97,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 0,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 700,
+            "contentRight": 700
+          },
+          "faq": {
+            "left": 1280,
+            "right": 2681,
+            "width": 1401,
+            "height": 1743.97,
+            "paddingLeft": 700,
+            "paddingRight": 700,
+            "borderLeft": 1,
+            "borderRight": 0,
+            "contentWidth": 0,
+            "contentLeft": 1981,
+            "contentRight": 1981
+          }
+        },
+        "heroImage": {
+          "renderedW": 1279,
+          "renderedH": 1474.25,
+          "naturalW": 600,
+          "naturalH": 488,
+          "scale": 2.13,
+          "figcaptionTopAtScroll0": 386.25,
+          "figcaptionVisibleAtScroll0Within987": true
+        },
+        "originImage": {
+          "renderedW": 0,
+          "renderedH": 0,
+          "naturalW": 560,
+          "naturalH": 420,
+          "visible": false
+        },
+        "heroActions": [
+          {
+            "text": "Cotação Atacado no WhatsApp →",
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0,
+            "visible": false
+          },
+          {
+            "text": "Pedido Varejo no WhatsApp →",
+            "left": 700,
+            "right": 818.69,
+            "width": 118.69,
+            "height": 74.56,
+            "visible": true
+          },
+          {
+            "text": "Ver safra & catálogo ↓",
+            "left": 700,
+            "right": 807.45,
+            "width": 107.45,
+            "height": 74.56,
+            "visible": true
+          }
+        ],
+        "clippedCount": 2,
+        "clippedSample": [
+          {
+            "tag": "DIV",
+            "cls": "inset section logistics-card retail is-a",
+            "left": 1280,
+            "right": 2681
+          },
+          {
+            "tag": "SECTION",
+            "cls": "inset section faq",
+            "left": 1280,
+            "right": 2681
+          }
+        ],
+        "faqClosed": {
+          "h1Lines": 12,
+          "scroll": {
+            "docScrollWidth": 2681,
+            "bodyScrollWidth": 2681,
+            "docScrollHeight": 6945,
+            "horizontalOverflow": true
+          },
+          "contentWidthsEqual": true
+        }
+      }
+    ]
+  }
+}
