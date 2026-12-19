@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
+  <script src="profiles.js" defer></script>
 </head>
 <body>
   <a class="skip button" href="#conteudo">Pular para o conteúdo</a>
@@ -35,7 +36,8 @@
           <h1 id="titulo">Bananas frescas no <em>ponto exato</em> para a sua banca ou sua família.</h1>
           <p>Abastecemos mercados, sacolões, padarias e restaurantes com caixas climatizadas e rota regional, além de venda direta por quilo ou penca para famílias da região.</p>
           <div class="actions">
-            <a class="button primary" href="#contato">Falar com a equipe <span aria-hidden="true">→</span></a>
+            <a class="button primary" href="#contato" data-profile="atacado">Cotação Atacado <span aria-hidden="true">→</span></a>
+            <a class="button primary" href="#contato" data-profile="varejo">Pedido Varejo <span aria-hidden="true">→</span></a>
             <a class="button outline" href="#catalogo">Ver safra &amp; catálogo <span aria-hidden="true">↓</span></a>
           </div>
         </div>
@@ -51,7 +53,108 @@
       </figure>
     </section>
 
-    <section id="catalogo" class="wrap section"><h2>Variedades in natura disponíveis</h2></section>
+    <section id="catalogo" aria-labelledby="variedades">
+      <div class="wrap profile-header" id="perfil">
+        <div><h2 id="perfil-titulo">Selecione seu perfil de compra</h2><p>Confira unidades, valores e opções de entrega.</p></div>
+        <div id="profile-tabs" hidden>
+          <button type="button" id="tab-atacado" data-select="atacado">Atacado · Caixas &amp; lotes <small>A partir de 1 caixa fechada</small></button>
+          <button type="button" id="tab-varejo" data-select="varejo">Varejo · Quilo ou penca <small>Preços de referência por kg</small></button>
+        </div>
+      </div>
+      <div id="profile-panel">
+        <div class="profile-banner wholesale" data-profile="atacado"><div class="wrap"><strong>Atacado</strong> · Caixas de 15 a 22 kg · Cotação do dia · Rota regional de terça a sábado</div></div>
+        <div class="profile-banner retail" data-profile="varejo"><div class="wrap"><strong>Varejo</strong> · A partir de 1 kg ou 1 penca · Preços de referência · Retirada e delivery local</div></div>
+        <div class="wrap section">
+          <div class="catalog-heading"><h2 id="variedades">Variedades in natura disponíveis</h2><p>Verde · De vez · Madura</p></div>
+          <div class="catalog-grid">
+          <article class="variety">
+            <div class="card-meta eyebrow"><span data-profile="atacado">Atacado · Caixa 22 kg</span><span data-profile="varejo">Varejo · Quilo ou penca</span><span>Vale do Ribeira · SP</span></div>
+            <img src="assets/var-nanica.jpg" alt="Penca de Banana Nanica" width="640" height="360" loading="lazy">
+            <h3>Banana Nanica</h3>
+            <p>Polpa macia, doce intenso e alto giro diário para mercados, sacolões, padarias e vitaminas.</p>
+            <ul class="maturation" aria-label="Pontos de maturação"><li>Verde</li><li>De vez</li><li>Madura</li></ul>
+            <div class="offer" data-profile="atacado">
+              <p><strong>Cotação do dia no WhatsApp</strong> <span>Mín. 1 caixa (22 kg)</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa%20para%20%2ABanana%20Nanica%2A%20%28pontos%3A%20Verde%20%2F%20De%20vez%20%2F%20Madura%29.">Cotar Banana Nanica (Atacado) <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="offer" data-profile="varejo">
+              <p><strong>R$ 6,90/kg</strong> (referência) <span>Mín. 1 kg ou 1 penca</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29%20de%20%2ABanana%20Nanica%2A.%20Quais%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedir Banana Nanica (Varejo) <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="variety">
+            <div class="card-meta eyebrow"><span data-profile="atacado">Atacado · Caixa 20 kg</span><span data-profile="varejo">Varejo · Quilo ou penca</span><span>Serra da Mantiqueira</span></div>
+            <img src="assets/var-prata.jpg" alt="Penca de Banana Prata" width="640" height="360" loading="lazy">
+            <h3>Banana Prata</h3>
+            <p>Textura firme, doçura equilibrada e maior resistência natural na banca e na fruteira.</p>
+            <ul class="maturation" aria-label="Pontos de maturação"><li>Verde</li><li>De vez</li><li>Madura</li></ul>
+            <div class="offer" data-profile="atacado">
+              <p><strong>Cotação do dia no WhatsApp</strong> <span>Mín. 1 caixa (20 kg)</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa%20para%20%2ABanana%20Prata%2A%20%28pontos%3A%20Verde%20%2F%20De%20vez%20%2F%20Madura%29.">Cotar Banana Prata (Atacado) <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="offer" data-profile="varejo">
+              <p><strong>R$ 8,50/kg</strong> (referência) <span>Mín. 1 kg ou 1 penca</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29%20de%20%2ABanana%20Prata%2A.%20Quais%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedir Banana Prata (Varejo) <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="variety">
+            <div class="card-meta eyebrow"><span data-profile="atacado">Atacado · Caixa 18 kg</span><span data-profile="varejo">Varejo · Quilo ou penca</span><span>Lavoura selecionada</span></div>
+            <img src="assets/var-maca.jpg" alt="Penca de Banana Maçã" width="640" height="360" loading="lazy">
+            <h3>Banana Maçã</h3>
+            <p>Aroma frutado e polpa cremosa delicada, favorita de empórios e famílias.</p>
+            <ul class="maturation" aria-label="Pontos de maturação"><li>Verde</li><li>De vez</li><li>Madura</li></ul>
+            <div class="offer" data-profile="atacado">
+              <p><strong>Cotação do dia no WhatsApp</strong> <span>Mín. 1 caixa (18 kg)</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa%20para%20%2ABanana%20Ma%C3%A7%C3%A3%2A%20%28pontos%3A%20Verde%20%2F%20De%20vez%20%2F%20Madura%29.">Cotar Banana Maçã (Atacado) <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="offer" data-profile="varejo">
+              <p><strong>R$ 11,90/kg</strong> (referência) <span>Mín. 1 kg ou 1 penca</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29%20de%20%2ABanana%20Ma%C3%A7%C3%A3%2A.%20Quais%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedir Banana Maçã (Varejo) <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="variety">
+            <div class="card-meta eyebrow"><span data-profile="atacado">Atacado · Caixa 20 kg</span><span data-profile="varejo">Varejo · Quilo ou penca</span><span>Safra culinária</span></div>
+            <img src="assets/var-daterra.jpg" alt="Penca de Banana Da Terra" width="640" height="360" loading="lazy">
+            <h3>Banana Da Terra</h3>
+            <p>Fruto graúdo e consistente para grelhados, assados e pratos típicos.</p>
+            <ul class="maturation" aria-label="Pontos de maturação"><li>Verde</li><li>De vez</li><li>Madura</li></ul>
+            <div class="offer" data-profile="atacado">
+              <p><strong>Cotação do dia no WhatsApp</strong> <span>Mín. 1 caixa (20 kg)</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa%20para%20%2ABanana%20Da%20Terra%2A%20%28pontos%3A%20Verde%20%2F%20De%20vez%20%2F%20Madura%29.">Cotar Banana Da Terra (Atacado) <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="offer" data-profile="varejo">
+              <p><strong>R$ 12,90/kg</strong> (referência) <span>Mín. 1 kg ou 1 penca</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29%20de%20%2ABanana%20Da%20Terra%2A.%20Quais%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedir Banana Da Terra (Varejo) <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="variety">
+            <div class="card-meta eyebrow"><span data-profile="atacado">Atacado · Caixa 15 kg</span><span data-profile="varejo">Varejo · Quilo ou penca</span><span>Colheita especial</span></div>
+            <img src="assets/var-ouro.jpg" alt="Penca de Banana Ouro" width="640" height="360" loading="lazy">
+            <h3>Banana Ouro</h3>
+            <p>Pequena, casca fina dourada e sabor melado, ótima para cafés e sobremesas.</p>
+            <ul class="maturation" aria-label="Pontos de maturação"><li>Verde</li><li>De vez</li><li>Madura</li></ul>
+            <div class="offer" data-profile="atacado">
+              <p><strong>Cotação do dia no WhatsApp</strong> <span>Mín. 1 caixa (15 kg)</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Sou%20comprador%20de%20%2AAtacado%2A%20e%20gostaria%20da%20cota%C3%A7%C3%A3o%20do%20dia%20por%20caixa%20para%20%2ABanana%20Ouro%2A%20%28pontos%3A%20Verde%20%2F%20De%20vez%20%2F%20Madura%29.">Cotar Banana Ouro (Atacado) <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="offer" data-profile="varejo">
+              <p><strong>R$ 10,90/kg</strong> (referência) <span>Mín. 1 kg ou 1 penca</span></p>
+              <a class="button primary" href="https://wa.me/5511988427310?text=Ol%C3%A1%2C%20Casa%20da%20Banana%20Dourada%21%20Quero%20fazer%20um%20pedido%20de%20%2AVarejo%2A%20%28kg%20ou%20penca%29%20de%20%2ABanana%20Ouro%2A.%20Quais%20pontos%20de%20matura%C3%A7%C3%A3o%20est%C3%A3o%20dispon%C3%ADveis%20hoje%3F">Pedir Banana Ouro (Varejo) <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <aside class="variety mixed">
+            <p class="eyebrow" data-profile="atacado">Carga mista · Atacado</p>
+            <p class="eyebrow" data-profile="varejo">Sacola mista · Varejo</p>
+            <h3>Precisa combinar variedades e pontos?</h3>
+            <p data-profile="atacado">Montamos cargas mistas com pontos Verde, De vez e Madura para abastecer sua banca.</p>
+            <p data-profile="varejo">Monte uma sacola mista com bananas para hoje e para os próximos dias.</p>
+            <p>Consulte a disponibilidade de um ponto ou volume específico com nossa equipe.</p>
+            <a class="button outline" href="#contato">Consultar disponibilidade <span aria-hidden="true">→</span></a>
+          </aside>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="origem" class="split origin" aria-labelledby="origem-titulo">
       <div class="inset section origin-story">
@@ -78,7 +181,22 @@
       </div>
     </section>
 
-    <section class="wrap section" id="logistica"><h2>Entrega e retirada</h2></section>
+    <section class="split logistics" id="logistica" aria-label="Entrega e retirada">
+      <div class="inset section logistics-card wholesale" data-logistics="atacado">
+        <p class="eyebrow">Atacado · Entrega regional</p>
+        <h2>Rotas programadas para o seu comércio</h2>
+        <ul><li>Entregas de terça a sábado para comércios em um raio de 60 km.</li><li>A partir de 1 caixa fechada, com reposição recorrente combinada pelo WhatsApp.</li></ul>
+        <a class="button outline" href="#contato" data-profile="atacado">Consultar rota regional <span aria-hidden="true">→</span></a>
+        <button class="outline" type="button" data-jump="atacado" hidden>Ver catálogo Atacado <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="inset section logistics-card retail" data-logistics="varejo">
+        <p class="eyebrow">Varejo · Retirada &amp; delivery local</p>
+        <h2>Retirada no galpão ou entrega no bairro</h2>
+        <ul><li>Retire no Galpão 12 ou consulte entrega nos bairros atendidos.</li><li>A partir de 1 kg ou 1 penca. Confirme taxa e horário pelo WhatsApp.</li></ul>
+        <a class="button outline" href="#contato" data-profile="varejo">Consultar retirada ou entrega <span aria-hidden="true">→</span></a>
+        <button class="outline" type="button" data-jump="varejo" hidden>Ver catálogo Varejo <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
 
     <div class="split trust">
       <section class="inset section" aria-labelledby="depoimentos">

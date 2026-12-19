@@ -52,3 +52,20 @@ a { color: inherit; }
   .order { display: grid; grid-template-columns: 1fr 3fr; align-items: start; }
   .order ol { margin: 0; }
 }
+
+.profile-header, .catalog-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+.profile-header { padding-block: var(--space-4); }
+.catalog-heading { margin-bottom: var(--space-6); }
+.catalog-grid { display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) {
+  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

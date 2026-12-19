@@ -67,3 +67,36 @@ details p { padding-bottom: var(--space-3); }
 address { font-style: normal; margin-top: var(--space-4); }
 .contact { padding: var(--space-4); border: 1px solid var(--color-border-strong); border-top: 3px solid var(--color-brand-gold); }
 .phone { display: inline-flex; align-items: center; min-height: 48px; font-size: var(--font-size-xl); }
+
+#profile-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--color-bg-forest); }
+#profile-tabs button { display: block; text-align: left; min-height: 56px; background: var(--color-bg-canvas); color: var(--color-text-primary); }
+#profile-tabs small { display: block; font-weight: 400; margin-top: var(--space-1); }
+#profile-tabs [aria-selected="true"] { border-top: 3px solid var(--color-brand-gold); }
+#tab-atacado[aria-selected="true"] { background: var(--color-bg-forest); color: var(--color-text-inverse); }
+#tab-varejo[aria-selected="true"] { background: var(--color-brand-gold); }
+.wholesale { --profile-surface: var(--color-brand-leaf-light); }
+.retail { --profile-surface: var(--color-bg-accent); }
+.profile-banner { background: var(--profile-surface); border-block: 1px solid var(--color-border-strong); padding-block: var(--space-2); }
+.catalog-grid { border-top: 1px solid var(--color-bg-forest); border-left: 1px solid var(--color-bg-forest); }
+.variety { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); border-right: 1px solid var(--color-bg-forest); border-bottom: 1px solid var(--color-bg-forest); }
+.variety h3 { color: var(--color-bg-forest); }
+.variety h3 + p { margin-top: 0; }
+.variety img { height: auto; aspect-ratio: 1.72; background: #efe9d5; border: 1px solid var(--color-border-strong); }
+.card-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-1); color: var(--color-brand-leaf); }
+.maturation { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; padding: 0; }
+.maturation li { border-radius: var(--radius-sm); padding: 2px 8px; font-size: var(--font-size-xs); font-weight: 800; }
+.maturation li::before { content: "• " / ""; }
+.maturation li:nth-child(1) { background: var(--color-maturation-verde-bg); color: var(--color-maturation-verde-text); }
+.maturation li:nth-child(2) { background: var(--color-maturation-de-vez-bg); color: var(--color-maturation-de-vez-text); }
+.maturation li:nth-child(3) { background: var(--color-maturation-madura-bg); color: var(--color-maturation-madura-text); }
+.offer { margin-top: auto; border-top: 1px dashed var(--color-border-strong); padding-top: var(--space-2); }
+.offer p { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-1); margin-bottom: var(--space-2); }
+.offer .button, .mixed .button { width: 100%; }
+.mixed { background: var(--color-bg-subtle); }
+.mixed .button { margin-top: auto; }
+.logistics { border-block: 1px solid var(--color-bg-forest); }
+.logistics-card.is-active { background: var(--profile-surface); }
+.logistics h2 { margin-top: var(--space-2); }
+.logistics ul { list-style: none; padding: 0; margin-block: var(--space-3); }
+.logistics li { position: relative; padding: var(--space-3) 0 var(--space-3) var(--space-6); border-top: 1px solid var(--color-border-strong); }
+.logistics li::before { content: "→" / ""; position: absolute; left: 0; color: var(--color-brand-leaf); }
