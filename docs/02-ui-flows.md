@@ -151,7 +151,7 @@ Mantém o **Editorial Agro com linhas finas** do tema claro, trocando o papel cr
 
 ### Pranchas do tema escuro e arquivos exportados
 
-Arquivos em `/var/lib/openbot/OpenBot/Shared/projetos/banana-teste/exports/` (o tema claro `00`–`05` não foi sobrescrito):
+Arquivos exportados em `../../exports/` (pasta `exports/` na raiz do projeto; o tema claro `00`–`05` não foi sobrescrito):
 
 | Prancha no Penpot (página) | Dimensões | PNG exportado | Conteúdo |
 | :--- | :--- | :--- | :--- |
