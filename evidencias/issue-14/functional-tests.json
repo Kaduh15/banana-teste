@@ -1,0 +1,695 @@
+{
+  "generatedAt": "2026-12-19T14:37:25.235Z",
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "name": "HTTP system light first visit",
+      "ok": true,
+      "detail": {
+        "attr": null,
+        "stored": null,
+        "bg": "rgb(255, 253, 246)",
+        "colorScheme": "light",
+        "hidden": false,
+        "label": "Alternar para o tema escuro",
+        "pressed": "false",
+        "status": "",
+        "moon": "block",
+        "sun": "none",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "HTTP system dark first visit",
+      "ok": true,
+      "detail": {
+        "attr": null,
+        "stored": null,
+        "bg": "rgb(11, 31, 23)",
+        "colorScheme": "dark",
+        "hidden": false,
+        "label": "Alternar para o tema claro",
+        "pressed": "true",
+        "status": "",
+        "moon": "none",
+        "sun": "block",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Toggle applies dark immediately + aria + status + storage",
+      "ok": true,
+      "detail": {
+        "attr": "dark",
+        "stored": "dark",
+        "bg": "rgb(11, 31, 23)",
+        "colorScheme": "dark",
+        "hidden": false,
+        "label": "Alternar para o tema claro",
+        "pressed": "true",
+        "status": "Tema escuro aplicado.",
+        "moon": "none",
+        "sun": "block",
+        "scrollY": 1401,
+        "activeProfile": "varejo"
+      }
+    },
+    {
+      "name": "Toggle preserves scroll, profile, FAQ and focus",
+      "ok": true,
+      "detail": {
+        "before": {
+          "y": 1400,
+          "faq": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "profile": "varejo"
+        },
+        "after": {
+          "y": 1401,
+          "faq": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "profile": "varejo",
+          "focus": "theme-toggle"
+        }
+      }
+    },
+    {
+      "name": "Saved dark persists after reload with system light",
+      "ok": true,
+      "detail": {
+        "attr": "dark",
+        "stored": "dark",
+        "bg": "rgb(11, 31, 23)",
+        "colorScheme": "dark",
+        "hidden": false,
+        "label": "Alternar para o tema claro",
+        "pressed": "true",
+        "status": "",
+        "moon": "none",
+        "sun": "block",
+        "scrollY": 1401,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Space toggles back to light and saves",
+      "ok": true,
+      "detail": {
+        "attr": "light",
+        "stored": "light",
+        "bg": "rgb(255, 253, 246)",
+        "colorScheme": "light",
+        "hidden": false,
+        "label": "Alternar para o tema escuro",
+        "pressed": "false",
+        "status": "Tema claro aplicado.",
+        "moon": "block",
+        "sun": "none",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Saved light prevails over system dark",
+      "ok": true,
+      "detail": {
+        "attr": "light",
+        "stored": "light",
+        "bg": "rgb(255, 253, 246)",
+        "colorScheme": "light",
+        "hidden": false,
+        "label": "Alternar para o tema escuro",
+        "pressed": "false",
+        "status": "",
+        "moon": "block",
+        "sun": "none",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Head sync script sets dark before CSS/defer (no FOUC), toggle hidden without theme.js",
+      "ok": true,
+      "detail": {
+        "attr": "dark",
+        "bg": "rgb(11, 31, 23)",
+        "toggleHidden": true
+      }
+    },
+    {
+      "name": "System change in auto mode updates theme + aria",
+      "ok": true,
+      "detail": {
+        "sD": {
+          "attr": null,
+          "stored": null,
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "sL": {
+          "attr": null,
+          "stored": null,
+          "bg": "rgb(255, 253, 246)",
+          "colorScheme": "light",
+          "hidden": false,
+          "label": "Alternar para o tema escuro",
+          "pressed": "false",
+          "status": "",
+          "moon": "block",
+          "sun": "none",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        }
+      }
+    },
+    {
+      "name": "Manual dark not overridden by system changes",
+      "ok": true,
+      "detail": {
+        "a": {
+          "attr": "dark",
+          "stored": "dark",
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "Tema escuro aplicado.",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "b": {
+          "attr": "dark",
+          "stored": "dark",
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "Tema escuro aplicado.",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        }
+      }
+    },
+    {
+      "name": "Invalid stored value ignored (follows system dark)",
+      "ok": true,
+      "detail": {
+        "attr": null,
+        "stored": "roxo",
+        "bg": "rgb(11, 31, 23)",
+        "colorScheme": "dark",
+        "hidden": false,
+        "label": "Alternar para o tema claro",
+        "pressed": "true",
+        "status": "",
+        "moon": "none",
+        "sun": "block",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Blocked read: auto dark still works and manual light persists on page after system change",
+      "ok": true,
+      "detail": {
+        "s": {
+          "attr": null,
+          "stored": "ERR",
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "s2": {
+          "attr": "light",
+          "stored": "ERR",
+          "bg": "rgb(255, 253, 246)",
+          "colorScheme": "light",
+          "hidden": false,
+          "label": "Alternar para o tema escuro",
+          "pressed": "false",
+          "status": "Tema claro aplicado.",
+          "moon": "block",
+          "sun": "none",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "s3": {
+          "attr": "light",
+          "stored": "ERR",
+          "bg": "rgb(255, 253, 246)",
+          "colorScheme": "light",
+          "hidden": false,
+          "label": "Alternar para o tema escuro",
+          "pressed": "false",
+          "status": "Tema claro aplicado.",
+          "moon": "block",
+          "sun": "none",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "Blocked write: manual dark works and survives system changes",
+      "ok": true,
+      "detail": {
+        "s": {
+          "attr": "dark",
+          "stored": null,
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "Tema escuro aplicado.",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "s2": {
+          "attr": "dark",
+          "stored": null,
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "Tema escuro aplicado.",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "s3": {
+          "attr": "dark",
+          "stored": null,
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "Tema escuro aplicado.",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "Blocked read+write: loads auto dark, toggles to light in-page",
+      "ok": true,
+      "detail": {
+        "s": {
+          "attr": null,
+          "stored": "ERR",
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": false,
+          "label": "Alternar para o tema claro",
+          "pressed": "true",
+          "status": "",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "s2": {
+          "attr": "light",
+          "stored": "ERR",
+          "bg": "rgb(255, 253, 246)",
+          "colorScheme": "light",
+          "hidden": false,
+          "label": "Alternar para o tema escuro",
+          "pressed": "false",
+          "status": "Tema claro aplicado.",
+          "moon": "block",
+          "sun": "none",
+          "scrollY": 0,
+          "activeProfile": "atacado"
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "JS disabled + system dark: dark theme via CSS, toggle hidden, contacts functional",
+      "ok": true,
+      "detail": {
+        "s": {
+          "attr": null,
+          "stored": null,
+          "bg": "rgb(11, 31, 23)",
+          "colorScheme": "dark",
+          "hidden": true,
+          "label": "Alternar para o tema escuro",
+          "pressed": "false",
+          "status": "",
+          "moon": "none",
+          "sun": "block",
+          "scrollY": 0
+        },
+        "info": {
+          "toggleDisplay": "none",
+          "waLinks": 20,
+          "tel": 3,
+          "visibleProfileEls": 36
+        }
+      }
+    },
+    {
+      "name": "file:// light first visit, toggle, storage support recorded",
+      "ok": true,
+      "detail": {
+        "storedSupport": "dark",
+        "s2": {
+          "attr": "dark",
+          "bg": "rgb(11, 31, 23)",
+          "stored": "dark"
+        },
+        "afterReload": {
+          "attr": "dark",
+          "bg": "rgb(11, 31, 23)",
+          "stored": "dark"
+        },
+        "errors": []
+      }
+    },
+    {
+      "name": "file:// system dark first visit",
+      "ok": true,
+      "detail": {
+        "attr": null,
+        "stored": null,
+        "bg": "rgb(11, 31, 23)",
+        "colorScheme": "dark",
+        "hidden": false,
+        "label": "Alternar para o tema claro",
+        "pressed": "true",
+        "status": "",
+        "moon": "none",
+        "sun": "block",
+        "scrollY": 0,
+        "activeProfile": "atacado"
+      }
+    },
+    {
+      "name": "Toggle keyboard accessible 48x48 with 2px focus ring (light/dark)",
+      "ok": true,
+      "detail": {
+        "focusInfo": {
+          "focused": true,
+          "w": 48,
+          "h": 48,
+          "outline": "2px",
+          "outlineColor": "rgb(184, 125, 0)",
+          "outlineOffset": "2px",
+          "focusVisible": true,
+          "nextFocusable": true
+        },
+        "focusDark": {
+          "focused": true,
+          "outline": "2px",
+          "outlineColor": "rgb(242, 193, 78)",
+          "outlineOffset": "2px",
+          "focusVisible": true
+        },
+        "next": "WhatsApp Atacado →"
+      }
+    },
+    {
+      "name": "Dark key colors match tokens",
+      "ok": true,
+      "detail": {
+        "light": {
+          "bg": "rgb(255, 253, 246)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30)"
+        },
+        "dark": {
+          "body": {
+            "bg": "rgb(11, 31, 23)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214)"
+          },
+          "hero": {
+            "bg": "rgb(14, 40, 29)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214) rgb(237, 231, 214) rgb(46, 84, 65)"
+          },
+          "origin": {
+            "bg": "rgb(14, 40, 29)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214)"
+          },
+          "variety": {
+            "bg": "rgb(16, 42, 32)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214) rgb(46, 84, 65) rgb(46, 84, 65) rgb(237, 231, 214)"
+          },
+          "mixed": {
+            "bg": "rgb(14, 40, 29)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214) rgb(46, 84, 65) rgb(46, 84, 65) rgb(237, 231, 214)"
+          },
+          "band": {
+            "bg": "rgb(18, 53, 39)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(242, 236, 220)"
+          },
+          "footer": {
+            "bg": "rgb(7, 22, 15)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(242, 236, 220)"
+          },
+          "contact": {
+            "bg": "rgb(16, 44, 33)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(242, 193, 78) rgb(36, 80, 62) rgb(36, 80, 62)"
+          },
+          "inline": {
+            "bg": "rgb(18, 48, 36)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(242, 193, 78) rgb(46, 84, 65) rgb(46, 84, 65)"
+          },
+          "faq": {
+            "bg": "rgb(14, 40, 29)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214) rgb(237, 231, 214) rgb(237, 231, 214) rgb(46, 84, 65)"
+          },
+          "ripeness": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(36, 68, 52) rgb(237, 231, 214) rgb(237, 231, 214)"
+          },
+          "badge1": {
+            "bg": "rgb(23, 63, 43)",
+            "color": "rgb(167, 232, 188)",
+            "border": "rgb(167, 232, 188)"
+          },
+          "badge2": {
+            "bg": "rgb(61, 49, 21)",
+            "color": "rgb(245, 210, 122)",
+            "border": "rgb(245, 210, 122)"
+          },
+          "badge3": {
+            "bg": "rgb(67, 36, 22)",
+            "color": "rgb(255, 180, 138)",
+            "border": "rgb(255, 180, 138)"
+          },
+          "whats": {
+            "bg": "rgb(21, 128, 61)",
+            "color": "rgb(255, 255, 255)",
+            "border": "rgb(21, 128, 61)"
+          },
+          "support": {
+            "bg": "rgb(27, 74, 51)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(58, 107, 83)"
+          },
+          "gold": {
+            "bg": "rgb(242, 193, 78)",
+            "color": "rgb(11, 31, 23)",
+            "border": "rgba(0, 0, 0, 0)"
+          },
+          "outline": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(58, 95, 75)"
+          },
+          "tabAtacado": {
+            "bg": "rgb(27, 74, 51)",
+            "color": "rgb(242, 236, 220)",
+            "border": "rgb(242, 193, 78) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0)"
+          },
+          "banner": {
+            "bg": "rgb(18, 48, 36)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(46, 84, 65) rgb(237, 231, 214)"
+          },
+          "logi": {
+            "bg": "rgb(15, 42, 33)",
+            "color": "rgb(237, 231, 214)",
+            "border": "rgb(237, 231, 214)"
+          },
+          "phone": {
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(127, 212, 154)",
+            "border": "rgb(127, 212, 154)"
+          }
+        }
+      }
+    },
+    {
+      "name": "Light key colors preserved from approved theme",
+      "ok": true,
+      "detail": {
+        "body": {
+          "bg": "rgb(255, 253, 246)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30)"
+        },
+        "hero": {
+          "bg": "rgb(250, 243, 221)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30) rgb(28, 36, 30) rgb(19, 58, 34)"
+        },
+        "origin": {
+          "bg": "rgb(250, 243, 221)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30)"
+        },
+        "variety": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30) rgb(19, 58, 34) rgb(19, 58, 34) rgb(28, 36, 30)"
+        },
+        "mixed": {
+          "bg": "rgb(250, 243, 221)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30) rgb(19, 58, 34) rgb(19, 58, 34) rgb(28, 36, 30)"
+        },
+        "band": {
+          "bg": "rgb(19, 58, 34)",
+          "color": "rgb(255, 253, 246)",
+          "border": "rgb(255, 253, 246)"
+        },
+        "footer": {
+          "bg": "rgb(19, 58, 34)",
+          "color": "rgb(255, 253, 246)",
+          "border": "rgb(255, 253, 246)"
+        },
+        "contact": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 253, 246)",
+          "border": "rgb(244, 180, 0) rgb(205, 190, 150) rgb(205, 190, 150)"
+        },
+        "inline": {
+          "bg": "rgb(255, 253, 246)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(244, 180, 0) rgb(205, 190, 150) rgb(205, 190, 150)"
+        },
+        "faq": {
+          "bg": "rgb(250, 243, 221)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30)"
+        },
+        "ripeness": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(205, 190, 150) rgb(28, 36, 30) rgb(28, 36, 30)"
+        },
+        "badge1": {
+          "bg": "rgb(220, 252, 231)",
+          "color": "rgb(20, 83, 45)",
+          "border": "rgb(20, 83, 45)"
+        },
+        "badge2": {
+          "bg": "rgb(254, 243, 199)",
+          "color": "rgb(146, 64, 14)",
+          "border": "rgb(146, 64, 14)"
+        },
+        "badge3": {
+          "bg": "rgb(255, 237, 213)",
+          "color": "rgb(154, 52, 18)",
+          "border": "rgb(154, 52, 18)"
+        },
+        "whats": {
+          "bg": "rgb(21, 128, 61)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "support": {
+          "bg": "rgb(19, 58, 34)",
+          "color": "rgb(255, 253, 246)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "gold": {
+          "bg": "rgb(244, 180, 0)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgba(0, 0, 0, 0)"
+        },
+        "outline": {
+          "bg": "rgb(255, 253, 246)",
+          "color": "rgb(19, 58, 34)",
+          "border": "rgb(19, 58, 34)"
+        },
+        "tabAtacado": {
+          "bg": "rgb(19, 58, 34)",
+          "color": "rgb(255, 253, 246)",
+          "border": "rgb(244, 180, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0)"
+        },
+        "banner": {
+          "bg": "rgb(230, 245, 236)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(205, 190, 150) rgb(28, 36, 30)"
+        },
+        "logi": {
+          "bg": "rgb(230, 245, 236)",
+          "color": "rgb(28, 36, 30)",
+          "border": "rgb(28, 36, 30)"
+        },
+        "phone": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(27, 94, 52)",
+          "border": "rgb(27, 94, 52)"
+        }
+      }
+    }
+  ]
+}

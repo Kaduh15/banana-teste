@@ -1,0 +1,129 @@
+{
+  "note": "Comparação de estilos computados em tema claro 1280px: dev (638352a) vs branch da Issue #14. Diferenças esperadas: cabeçalho com novo controle Sol/Lua (layout em grade) e correção do padding do banner de perfil (a regra da #11 estava atingindo .profile-banner.wholesale/.retail).",
+  "report": {
+    "atacado": [
+      {
+        "selector": ".brand",
+        "prop": "rect",
+        "before": [
+          319.3,
+          78.1,
+          717.1,
+          25.8
+        ],
+        "after": [
+          319.3,
+          78.1,
+          657.1,
+          25.8
+        ]
+      },
+      {
+        "selector": ".brand span",
+        "prop": "rect",
+        "before": [
+          495.7,
+          76.1,
+          19.3,
+          28
+        ],
+        "after": [
+          465.7,
+          76.1,
+          19.3,
+          28
+        ]
+      },
+      {
+        "selector": ".profile-banner.wholesale",
+        "prop": "paddingLeft",
+        "before": "700px",
+        "after": "0px"
+      },
+      {
+        "selector": ".profile-banner.wholesale strong",
+        "prop": "rect",
+        "before": [
+          732,
+          750.5,
+          56.5,
+          17
+        ],
+        "after": [
+          60,
+          749.5,
+          56.5,
+          20.9
+        ]
+      },
+      {
+        "selector": ".profile-banner.wholesale .wrap",
+        "prop": "rect",
+        "before": [
+          732,
+          749.5,
+          516,
+          20.9
+        ],
+        "after": [
+          60,
+          749.5,
+          1160,
+          20.9
+        ]
+      },
+      {
+        "selector": ".logistics-card.wholesale",
+        "prop": "boxShadow",
+        "before": "none",
+        "after": "rgba(0, 0, 0, 0) 0px 3px 0px 0px inset"
+      }
+    ],
+    "varejo": [
+      {
+        "selector": ".brand",
+        "prop": "rect",
+        "before": [
+          319.3,
+          78.1,
+          729.9,
+          25.8
+        ],
+        "after": [
+          319.3,
+          78.1,
+          669.9,
+          25.8
+        ]
+      },
+      {
+        "selector": ".brand span",
+        "prop": "rect",
+        "before": [
+          502,
+          76.1,
+          19.3,
+          28
+        ],
+        "after": [
+          472,
+          76.1,
+          19.3,
+          28
+        ]
+      },
+      {
+        "selector": ".profile-banner.wholesale",
+        "prop": "paddingLeft",
+        "before": "calc(100% - 580px)",
+        "after": "0px"
+      },
+      {
+        "selector": ".logistics-card.retail",
+        "prop": "boxShadow",
+        "before": "none",
+        "after": "rgba(0, 0, 0, 0) 0px 3px 0px 0px inset"
+      }
+    ]
+  }
+}

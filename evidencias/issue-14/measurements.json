@@ -1,0 +1,3662 @@
+{
+  "generatedAt": "2026-12-19T14:33:59.848Z",
+  "environment": {
+    "browser": "Chrome for Testing 159 (headless)",
+    "height": 987,
+    "http": "http://127.0.0.1:8795/index.html",
+    "file": "file:///var/lib/openbot/OpenBot/Shared/projetos/banana-teste/repo/index.html"
+  },
+  "matrix": [
+    {
+      "id": "light-atacado-360",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 360,
+      "protocol": "http",
+      "full": "light-atacado-360-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 360,
+        "height": 987,
+        "clientWidth": 360
+      },
+      "scroll": {
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "docScrollHeight": 7940,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 344,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 328,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 112.47,
+          "right": 160.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 172.47,
+          "right": 344,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 172.47,
+            "right": 344,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 328,
+        "origem": 328,
+        "atacado_logistica": 328,
+        "varejo_logistica": 328,
+        "depoimentos": 328,
+        "faq": 328
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-375",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 375,
+      "protocol": "http",
+      "full": "light-atacado-375-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7744,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 127.47,
+          "right": 175.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 187.47,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 187.47,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-768",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 768,
+      "protocol": "http",
+      "full": "light-atacado-768-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 768,
+        "height": 987,
+        "clientWidth": 768
+      },
+      "scroll": {
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "docScrollHeight": 4290,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 32,
+          "right": 492.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 460.47,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 504.47,
+          "right": 552.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 564.47,
+          "right": 736,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 564.47,
+            "right": 736,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 320,
+        "origem": 320,
+        "atacado_logistica": 320,
+        "varejo_logistica": 319,
+        "depoimentos": 320,
+        "faq": 319
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1280,
+      "protocol": "http",
+      "full": "light-atacado-1280-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3539,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 976.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 988.47,
+          "right": 1036.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1048.47,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1048.47,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-1440",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1440,
+      "protocol": "http",
+      "full": "light-atacado-1440-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1440,
+        "height": 987,
+        "clientWidth": 1440
+      },
+      "scroll": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "docScrollHeight": 3599,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 399.33,
+          "right": 1056.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1068.47,
+          "right": 1116.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1128.47,
+          "right": 1300,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1128.47,
+            "right": 1300,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-1920",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1920,
+      "protocol": "http",
+      "full": "light-atacado-1920-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1920,
+        "height": 987,
+        "clientWidth": 1920
+      },
+      "scroll": {
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "docScrollHeight": 3779,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 639.33,
+          "right": 1296.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1308.47,
+          "right": 1356.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1368.47,
+          "right": 1540,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1368.47,
+            "right": 1540,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-atacado-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 2560,
+      "protocol": "http",
+      "full": "light-atacado-2560-full.jpg",
+      "fold": "light-atacado-2560-2560x987-fold.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4019,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1616.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1628.47,
+          "right": 1676.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1688.47,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1688.47,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "light-varejo-360",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 360,
+      "protocol": "http",
+      "full": "light-varejo-360-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 360,
+        "height": 987,
+        "clientWidth": 360
+      },
+      "scroll": {
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "docScrollHeight": 7861,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 344,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 328,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 125.2,
+          "right": 173.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 185.2,
+          "right": 344,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 185.2,
+            "right": 344,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 328,
+        "origem": 328,
+        "atacado_logistica": 328,
+        "varejo_logistica": 328,
+        "depoimentos": 328,
+        "faq": 328
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-375",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 375,
+      "protocol": "http",
+      "full": "light-varejo-375-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7757,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 140.2,
+          "right": 188.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 200.2,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 200.2,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-768",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 768,
+      "protocol": "http",
+      "full": "light-varejo-768-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 768,
+        "height": 987,
+        "clientWidth": 768
+      },
+      "scroll": {
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "docScrollHeight": 4334,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 32,
+          "right": 505.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 473.2,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 517.2,
+          "right": 565.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 577.2,
+          "right": 736,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 577.2,
+            "right": 736,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 320,
+        "origem": 320,
+        "atacado_logistica": 320,
+        "varejo_logistica": 319,
+        "depoimentos": 320,
+        "faq": 319
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1280,
+      "protocol": "http",
+      "full": "light-varejo-1280-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3560,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 989.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1001.2,
+          "right": 1049.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1061.2,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1061.2,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-1440",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1440,
+      "protocol": "http",
+      "full": "light-varejo-1440-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1440,
+        "height": 987,
+        "clientWidth": 1440
+      },
+      "scroll": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "docScrollHeight": 3620,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 399.33,
+          "right": 1069.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1081.2,
+          "right": 1129.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1141.2,
+          "right": 1300,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1141.2,
+            "right": 1300,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-1920",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1920,
+      "protocol": "http",
+      "full": "light-varejo-1920-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1920,
+        "height": 987,
+        "clientWidth": 1920
+      },
+      "scroll": {
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "docScrollHeight": 3800,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 639.33,
+          "right": 1309.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1321.2,
+          "right": 1369.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1381.2,
+          "right": 1540,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1381.2,
+            "right": 1540,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "light-varejo-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 2560,
+      "protocol": "http",
+      "full": "light-varejo-2560-full.jpg",
+      "fold": "light-varejo-2560-2560x987-fold.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4040,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1629.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1641.2,
+          "right": 1689.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1701.2,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1701.2,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-atacado-360",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 360,
+      "protocol": "http",
+      "full": "dark-atacado-360-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 360,
+        "height": 987,
+        "clientWidth": 360
+      },
+      "scroll": {
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "docScrollHeight": 7940,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 344,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 328,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 112.47,
+          "right": 160.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 172.47,
+          "right": 344,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 172.47,
+            "right": 344,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 328,
+        "origem": 328,
+        "atacado_logistica": 328,
+        "varejo_logistica": 328,
+        "depoimentos": 328,
+        "faq": 328
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-375",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 375,
+      "protocol": "http",
+      "full": "dark-atacado-375-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7745,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 127.47,
+          "right": 175.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 187.47,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 187.47,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-768",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 768,
+      "protocol": "http",
+      "full": "dark-atacado-768-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 768,
+        "height": 987,
+        "clientWidth": 768
+      },
+      "scroll": {
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "docScrollHeight": 4290,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 32,
+          "right": 492.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 460.47,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 504.47,
+          "right": 552.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 564.47,
+          "right": 736,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 564.47,
+            "right": 736,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 320,
+        "origem": 320,
+        "atacado_logistica": 320,
+        "varejo_logistica": 319,
+        "depoimentos": 320,
+        "faq": 319
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1280,
+      "protocol": "http",
+      "full": "dark-atacado-1280-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3540,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 976.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 988.47,
+          "right": 1036.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1048.47,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1048.47,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-1440",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1440,
+      "protocol": "http",
+      "full": "dark-atacado-1440-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1440,
+        "height": 987,
+        "clientWidth": 1440
+      },
+      "scroll": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "docScrollHeight": 3600,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 399.33,
+          "right": 1056.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1068.47,
+          "right": 1116.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1128.47,
+          "right": 1300,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1128.47,
+            "right": 1300,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-1920",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1920,
+      "protocol": "http",
+      "full": "dark-atacado-1920-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1920,
+        "height": 987,
+        "clientWidth": 1920
+      },
+      "scroll": {
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "docScrollHeight": 3780,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 639.33,
+          "right": 1296.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1308.47,
+          "right": 1356.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1368.47,
+          "right": 1540,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1368.47,
+            "right": 1540,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-atacado-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 2560,
+      "protocol": "http",
+      "full": "dark-atacado-2560-full.jpg",
+      "fold": "dark-atacado-2560-2560x987-fold.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4020,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1616.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1628.47,
+          "right": 1676.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1688.47,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1688.47,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "dark-varejo-360",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 360,
+      "protocol": "http",
+      "full": "dark-varejo-360-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 360,
+        "height": 987,
+        "clientWidth": 360
+      },
+      "scroll": {
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "docScrollHeight": 7862,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 344,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 328,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 125.2,
+          "right": 173.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 185.2,
+          "right": 344,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 185.2,
+            "right": 344,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 328,
+        "origem": 328,
+        "atacado_logistica": 328,
+        "varejo_logistica": 328,
+        "depoimentos": 328,
+        "faq": 328
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-375",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 375,
+      "protocol": "http",
+      "full": "dark-varejo-375-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7758,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 140.2,
+          "right": 188.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 200.2,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 200.2,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-768",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 768,
+      "protocol": "http",
+      "full": "dark-varejo-768-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 768,
+        "height": 987,
+        "clientWidth": 768
+      },
+      "scroll": {
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "docScrollHeight": 4335,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 32,
+          "right": 505.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 473.2,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 517.2,
+          "right": 565.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 577.2,
+          "right": 736,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 577.2,
+            "right": 736,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 320,
+        "origem": 320,
+        "atacado_logistica": 320,
+        "varejo_logistica": 319,
+        "depoimentos": 320,
+        "faq": 319
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1280,
+      "protocol": "http",
+      "full": "dark-varejo-1280-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3560,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 989.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1001.2,
+          "right": 1049.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1061.2,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1061.2,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-1440",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1440,
+      "protocol": "http",
+      "full": "dark-varejo-1440-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1440,
+        "height": 987,
+        "clientWidth": 1440
+      },
+      "scroll": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "docScrollHeight": 3620,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 399.33,
+          "right": 1069.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1081.2,
+          "right": 1129.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1141.2,
+          "right": 1300,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1141.2,
+            "right": 1300,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-1920",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1920,
+      "protocol": "http",
+      "full": "dark-varejo-1920-full.jpg",
+      "fold": null,
+      "viewport": {
+        "width": 1920,
+        "height": 987,
+        "clientWidth": 1920
+      },
+      "scroll": {
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "docScrollHeight": 3800,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 639.33,
+          "right": 1309.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1321.2,
+          "right": 1369.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1381.2,
+          "right": 1540,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1381.2,
+            "right": 1540,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "dark-varejo-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 2560,
+      "protocol": "http",
+      "full": "dark-varejo-2560-full.jpg",
+      "fold": "dark-varejo-2560-2560x987-fold.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4040,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1629.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1641.2,
+          "right": 1689.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1701.2,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1701.2,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    }
+  ],
+  "fileMatrix": [
+    {
+      "id": "file-light-atacado-375",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 375,
+      "protocol": "file",
+      "full": "file-light-atacado-375-full.jpg",
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7744,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 127.47,
+          "right": 175.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 187.47,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 187.47,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-light-atacado-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1280,
+      "protocol": "file",
+      "full": "file-light-atacado-1280-full.jpg",
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3539,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 976.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 988.47,
+          "right": 1036.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1048.47,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1048.47,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-light-atacado-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 2560,
+      "protocol": "file",
+      "full": "file-light-atacado-2560-full.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4019,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1616.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1628.47,
+          "right": 1676.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1688.47,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1688.47,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-light-varejo-375",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 375,
+      "protocol": "file",
+      "full": "file-light-varejo-375-full.jpg",
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7757,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 140.2,
+          "right": 188.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 200.2,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 200.2,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "file-light-varejo-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1280,
+      "protocol": "file",
+      "full": "file-light-varejo-1280-full.jpg",
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3560,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 989.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1001.2,
+          "right": 1049.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1061.2,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1061.2,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "file-light-varejo-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "false",
+        "label": "Alternar para o tema escuro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 2560,
+      "protocol": "file",
+      "full": "file-light-varejo-2560-full.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4040,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1629.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1641.2,
+          "right": 1689.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1701.2,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1701.2,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(255, 253, 246)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(250, 243, 221)",
+        "band": "rgb(19, 58, 34)",
+        "footer": "rgb(19, 58, 34)",
+        "card": "rgba(0, 0, 0, 0)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "file-dark-atacado-375",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 375,
+      "protocol": "file",
+      "full": "file-dark-atacado-375-full.jpg",
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7745,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 127.47,
+          "right": 175.47,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 187.47,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 187.47,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-dark-atacado-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 1280,
+      "protocol": "file",
+      "full": "file-dark-atacado-1280-full.jpg",
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3540,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 976.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 988.47,
+          "right": 1036.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1048.47,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1048.47,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-dark-atacado-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "atacado",
+      "width": 2560,
+      "protocol": "file",
+      "full": "file-dark-atacado-2560-full.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4020,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1616.47,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 657.14,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1628.47,
+          "right": 1676.47,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1688.47,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 171.53,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Atacado →",
+            "left": 1688.47,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 171.53,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "atacado"
+    },
+    {
+      "id": "file-dark-varejo-375",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 375,
+      "protocol": "file",
+      "full": "file-dark-varejo-375-full.jpg",
+      "viewport": {
+        "width": 375,
+        "height": 987,
+        "clientWidth": 375
+      },
+      "scroll": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "docScrollHeight": 7758,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 193.5,
+        "brand": {
+          "left": 16,
+          "right": 359,
+          "top": 73,
+          "bottom": 124.5,
+          "width": 343,
+          "height": 51.5
+        },
+        "toggle": {
+          "left": 140.2,
+          "right": 188.2,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 200.2,
+          "right": 359,
+          "top": 132.5,
+          "bottom": 180.5,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 200.2,
+            "right": 359,
+            "top": 132.5,
+            "bottom": 180.5,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "29px",
+      "blocks": {
+        "hero": 343,
+        "origem": 343,
+        "atacado_logistica": 343,
+        "varejo_logistica": 343,
+        "depoimentos": 343,
+        "faq": 343
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "file-dark-varejo-1280",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 1280,
+      "protocol": "file",
+      "full": "file-dark-varejo-1280-full.jpg",
+      "viewport": {
+        "width": 1280,
+        "height": 987,
+        "clientWidth": 1280
+      },
+      "scroll": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "docScrollHeight": 3560,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 319.33,
+          "right": 989.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1001.2,
+          "right": 1049.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1061.2,
+          "right": 1220,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1061.2,
+            "right": 1220,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    },
+    {
+      "id": "file-dark-varejo-2560",
+      "theme": {
+        "attr": null,
+        "pressed": "true",
+        "label": "Alternar para o tema claro",
+        "visible": true
+      },
+      "profile": "varejo",
+      "width": 2560,
+      "protocol": "file",
+      "full": "file-dark-varejo-2560-full.jpg",
+      "viewport": {
+        "width": 2560,
+        "height": 987,
+        "clientWidth": 2560
+      },
+      "scroll": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "docScrollHeight": 4040,
+        "horizontalOverflow": false
+      },
+      "header": {
+        "height": 122,
+        "brand": {
+          "left": 959.33,
+          "right": 1629.2,
+          "top": 78.13,
+          "bottom": 103.88,
+          "width": 669.88,
+          "height": 25.75
+        },
+        "toggle": {
+          "left": 1641.2,
+          "right": 1689.2,
+          "top": 61,
+          "bottom": 109,
+          "width": 48,
+          "height": 48
+        },
+        "quick": {
+          "left": 1701.2,
+          "right": 1860,
+          "top": 61,
+          "bottom": 109,
+          "width": 158.8,
+          "height": 48
+        },
+        "quickCtas": [
+          {
+            "text": "WhatsApp Varejo →",
+            "left": 1701.2,
+            "right": 1860,
+            "top": 61,
+            "bottom": 109,
+            "width": 158.8,
+            "height": 48
+          }
+        ],
+        "toggleSizeOk": true,
+        "overlapBrandToggle": false,
+        "overlapToggleQuick": false,
+        "overlapBrandQuick": false,
+        "toggleWithinViewport": true,
+        "ctaHeightsOk": true
+      },
+      "h1Lines": 3,
+      "h1FontSize": "42px",
+      "blocks": {
+        "hero": 520,
+        "origem": 520,
+        "atacado_logistica": 520,
+        "varejo_logistica": 519,
+        "depoimentos": 520,
+        "faq": 519
+      },
+      "overflowCount": 0,
+      "overflowSample": [],
+      "colors": {
+        "body": "rgb(11, 31, 23)",
+        "header": "rgba(0, 0, 0, 0)",
+        "hero": "rgb(14, 40, 29)",
+        "band": "rgb(18, 53, 39)",
+        "footer": "rgb(7, 22, 15)",
+        "card": "rgb(16, 42, 32)"
+      },
+      "imgsOk": true,
+      "activeProfile": "varejo"
+    }
+  ],
+  "states": [
+    {
+      "name": "toggle-focus-dark",
+      "active": "theme-toggle",
+      "fv": true
+    },
+    {
+      "name": "faq",
+      "faqBox": {
+        "x": 720,
+        "y": 2875.625,
+        "width": 720,
+        "height": 401.328125
+      }
+    },
+    {
+      "name": "toggle-focus-light",
+      "active": "theme-toggle",
+      "fv": true
+    }
+  ]
+}
