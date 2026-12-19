@@ -45,7 +45,13 @@ a { color: inherit; }
 }
 @media (min-width: 1280px) {
   h1 { font-size: var(--font-size-4xl); }
-  .inset { padding-inline: max(44px, calc((100vw - 1160px) / 2)); }
+  .inset { padding-inline: 60px; }
+  .hero-copy, .origin-story, .wholesale, .trust > section:first-child {
+    padding-inline-start: calc(100% - 580px);
+  }
+  .retail, .faq {
+    padding-inline-end: calc(100% - 580px);
+  }
   .mast-note { display: block; }
   .masthead .brand { text-align: center; }
   .top-inner nav { display: flex; gap: var(--space-6); }
